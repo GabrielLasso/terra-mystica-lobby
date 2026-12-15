@@ -1,0 +1,2109 @@
+bower_components/context-free-parser/.bower.json
+  s_675a58f7888efc::t_08096d91061194 1-18
+bower_components/context-free-parser/README.md
+  s_675a58f7888efc::t_49eaeaf5d352a9 1-4
+bower_components/context-free-parser/bower.json
+  s_675a58f7888efc::t_f0a8e7ea7e24ef 1-8
+bower_components/context-free-parser/context-free-parser.html
+  s_675a58f7888efc::t_ac1e834f66f430 1-49
+bower_components/context-free-parser/context-free-parser.js
+  s_675a58f7888efc::t_99b7e5fed045e6 1-153
+bower_components/context-free-parser/demo.html
+  s_675a58f7888efc::t_7ace426ab08fa7 1-34
+bower_components/context-free-parser/index.html
+  s_675a58f7888efc::t_28195f8ace78e3 1-22
+bower_components/context-free-parser/package.json
+  s_675a58f7888efc::t_d426851fa77f0b 1-16
+bower_components/core-a11y-keys/.bower.json
+  s_675a58f7888efc::t_bd8c44faf8d028 1-28
+bower_components/core-a11y-keys/README.md
+  s_675a58f7888efc::t_1a10b97947f3b4 1-4
+bower_components/core-a11y-keys/bower.json
+  s_675a58f7888efc::t_66ad400ff1d31d 1-18
+bower_components/core-a11y-keys/core-a11y-keys.html
+  s_675a58f7888efc::t_af5bf6ef81f6da 1-342
+bower_components/core-a11y-keys/demo.html
+  s_675a58f7888efc::t_2f1f78043f21c7 1-41
+bower_components/core-a11y-keys/index.html
+  s_675a58f7888efc::t_7fbed6b495df73 1-22
+bower_components/core-ajax/.bower.json
+  s_675a58f7888efc::t_d25786f9f5bd62 1-21
+bower_components/core-ajax/README.md
+  s_675a58f7888efc::t_db606022a39dc7 1-7
+bower_components/core-ajax/bower.json
+  s_675a58f7888efc::t_ca76e5d5b7a56f 1-11
+bower_components/core-ajax/core-ajax.html
+  s_675a58f7888efc::t_cc359c9fee8be7 1-434
+bower_components/core-ajax/core-xhr.html
+  s_675a58f7888efc::t_6b81744a5bb7a9 1-116
+bower_components/core-ajax/demo-progress.html
+  s_675a58f7888efc::t_1a00708d9486bb 1-65
+bower_components/core-ajax/demo.html
+  s_675a58f7888efc::t_8efdfb8d9bce38 1-43
+bower_components/core-ajax/index.html
+  s_675a58f7888efc::t_72e480a60ed5ef 1-22
+bower_components/core-ajax/metadata.html
+  s_675a58f7888efc::t_f243904b532a98 1-23
+bower_components/core-animated-pages/.bower.json
+  s_675a58f7888efc::t_042abd81935a76 1-22
+bower_components/core-animated-pages/README.md
+  s_675a58f7888efc::t_83aa3d546bf3ff 1-4
+bower_components/core-animated-pages/bower.json
+  s_675a58f7888efc::t_eccabcc1f8d0e2 1-12
+bower_components/core-animated-pages/core-animated-pages.css
+  s_675a58f7888efc::t_cacbf81b160e08 1-28
+bower_components/core-animated-pages/core-animated-pages.html
+  s_675a58f7888efc::t_c23966d9647565 1-459
+bower_components/core-animated-pages/demo.html
+  s_675a58f7888efc::t_380a252c115bf0 1-23
+bower_components/core-animated-pages/demos/grid.html
+  s_675a58f7888efc::t_af14b93ad8e044 1-120
+bower_components/core-animated-pages/demos/list.html
+  s_675a58f7888efc::t_3461c8ef848f46 1-126
+bower_components/core-animated-pages/demos/music.html
+  s_675a58f7888efc::t_ab0a132228486a 1-182
+bower_components/core-animated-pages/demos/nested-animated-pages.html
+  s_675a58f7888efc::t_f048676d25bb54 1-113
+bower_components/core-animated-pages/demos/nested.html
+  s_675a58f7888efc::t_87489f00ddffa4 1-112
+bower_components/core-animated-pages/demos/news.html
+  s_675a58f7888efc::t_e667cb0b3539ef 1-255
+bower_components/core-animated-pages/demos/quiz1.html
+  s_675a58f7888efc::t_dc05fd20ea3571 1-263
+bower_components/core-animated-pages/demos/shadow.html
+  s_675a58f7888efc::t_b84e17ebdca704 1-142
+bower_components/core-animated-pages/demos/simple.html
+  s_675a58f7888efc::t_d2a5c527eca6e5 1-98
+bower_components/core-animated-pages/index.html
+  s_675a58f7888efc::t_c6eb135628759e 1-22
+bower_components/core-animated-pages/metadata.html
+  s_675a58f7888efc::t_d8a21df534250e 1-38
+bower_components/core-animated-pages/transitions/cascade-transition.html
+  s_675a58f7888efc::t_6fbb2e19f74679 1-138
+bower_components/core-animated-pages/transitions/core-transition-pages.html
+  s_675a58f7888efc::t_1a0a8d0d1344a5 1-175
+bower_components/core-animated-pages/transitions/cross-fade.html
+  s_675a58f7888efc::t_41c41415f756fb 1-173
+bower_components/core-animated-pages/transitions/hero-transition.css
+  s_675a58f7888efc::t_152999dbd35ee2 1-22
+bower_components/core-animated-pages/transitions/hero-transition.html
+  s_675a58f7888efc::t_e02d0cf34f90b9 1-324
+bower_components/core-animated-pages/transitions/list-cascade.html
+  s_675a58f7888efc::t_eb67b1e69a664d 1-58
+bower_components/core-animated-pages/transitions/scale-up.html
+  s_675a58f7888efc::t_ec76e9b0517f56 1-37
+bower_components/core-animated-pages/transitions/slide-down.html
+  s_675a58f7888efc::t_db38a0172b1a85 1-55
+bower_components/core-animated-pages/transitions/slide-from-bottom.html
+  s_675a58f7888efc::t_c9ded3994b6fe7 1-38
+bower_components/core-animated-pages/transitions/slide-from-right.html
+  s_675a58f7888efc::t_1c77c7fe33b385 1-43
+bower_components/core-animated-pages/transitions/slide-up.html
+  s_675a58f7888efc::t_2c3c44d5808ddd 1-82
+bower_components/core-animated-pages/transitions/tile-cascade.html
+  s_675a58f7888efc::t_6b44904ecbee4f 1-101
+bower_components/core-animation/.bower.json
+  s_675a58f7888efc::t_02dd26c0e9cbf6 1-19
+bower_components/core-animation/README.md
+  s_675a58f7888efc::t_6bdc51c51c58d2 1-4
+bower_components/core-animation/bower.json
+  s_675a58f7888efc::t_ce5d0c6ee7f713 1-9
+bower_components/core-animation/core-animation-group.html
+  s_675a58f7888efc::t_1777a930c194ce 1-169
+bower_components/core-animation/core-animation.html
+  s_675a58f7888efc::t_d8b589d86c5518 1-525
+bower_components/core-animation/demo.html
+  s_675a58f7888efc::t_72451ab69aee2b 1-193
+bower_components/core-animation/index.html
+  s_675a58f7888efc::t_dc928ee9d9be8d 1-22
+bower_components/core-animation/web-animations.html
+  s_675a58f7888efc::t_5d3d3af6979b61 1-10
+bower_components/core-collapse/.bower.json
+  s_675a58f7888efc::t_9978811abd17a4 1-22
+bower_components/core-collapse/README.md
+  s_675a58f7888efc::t_4fdf071df315e6 1-7
+bower_components/core-collapse/bower.json
+  s_675a58f7888efc::t_3b95d8c1219386 1-12
+bower_components/core-collapse/core-collapse.css
+  s_675a58f7888efc::t_cb1d1dc47fd81f 1-16
+bower_components/core-collapse/core-collapse.html
+  s_675a58f7888efc::t_3f215d306b4c1a 1-307
+bower_components/core-collapse/demo.html
+  s_675a58f7888efc::t_c307f419310a6c 1-75
+bower_components/core-collapse/index.html
+  s_675a58f7888efc::t_a466bdca8cf507 1-22
+bower_components/core-component-page/.bower.json
+  s_675a58f7888efc::t_8e8d13c996cb21 1-19
+bower_components/core-component-page/README.md
+  s_675a58f7888efc::t_caf18c1ba544b7 1-9
+bower_components/core-component-page/bower.json
+  s_675a58f7888efc::t_b6749117a65ddd 1-9
+bower_components/core-component-page/core-component-page.html
+  s_675a58f7888efc::t_6a31051566850f 1
+bower_components/core-component-page/demo.html
+  s_675a58f7888efc::t_cce32e77382bfb 1-23
+bower_components/core-component-page/index.html
+  s_675a58f7888efc::t_56c7136565bf92 1-22
+bower_components/core-doc-viewer/.bower.json
+  s_675a58f7888efc::t_bd72a8d4015d6d 1-27
+bower_components/core-doc-viewer/README.md
+  s_675a58f7888efc::t_1b970020d9928f 1-10
+bower_components/core-doc-viewer/bower.json
+  s_675a58f7888efc::t_66f364586a2e6b 1-17
+bower_components/core-doc-viewer/core-doc-viewer.html
+  s_675a58f7888efc::t_b0a13824f5c3ea 1-228
+bower_components/core-doc-viewer/demo.html
+  s_675a58f7888efc::t_ddcba1e6fe46ca 1-46
+bower_components/core-doc-viewer/elements/core-doc-page.css
+  s_675a58f7888efc::t_93469be9274e70 1-175
+bower_components/core-doc-viewer/elements/core-doc-page.html
+  s_675a58f7888efc::t_cdbb1899eacd22 1-229
+bower_components/core-doc-viewer/elements/core-doc-toc.css
+  s_675a58f7888efc::t_cff74f139c29f5 1-27
+bower_components/core-doc-viewer/elements/core-doc-toc.html
+  s_675a58f7888efc::t_dac5b3bf335cd8 1-67
+bower_components/core-doc-viewer/index.html
+  s_675a58f7888efc::t_a89d17eaa0a255 1-22
+bower_components/core-docs/.bower.json
+  s_675a58f7888efc::t_93d27c811fefeb 1-18
+bower_components/core-docs/README.md
+  s_675a58f7888efc::t_ded1661d5ae901 1-4
+bower_components/core-docs/bower.json
+  s_675a58f7888efc::t_7d680f5234ebcf 1-8
+bower_components/core-docs/index.html
+  s_675a58f7888efc::t_110412ab8db7ee 1-71
+bower_components/core-drag-drop/.bower.json
+  s_675a58f7888efc::t_af54e656d0608e 1-14
+bower_components/core-drag-drop/core-drag-drop.html
+  s_675a58f7888efc::t_45d3dfc68b7a1a 1-114
+bower_components/core-drag-drop/demo.html
+  s_675a58f7888efc::t_5e280fd56b285a 1-102
+bower_components/core-drag-drop/index.html
+  s_675a58f7888efc::t_15ba46c8a33bb9 1-22
+bower_components/core-drawer-panel/.bower.json
+  s_675a58f7888efc::t_8f75f91c1731d9 1-19
+bower_components/core-drawer-panel/README.md
+  s_675a58f7888efc::t_6c45803fc9152f 1-7
+bower_components/core-drawer-panel/bower.json
+  s_675a58f7888efc::t_e2b62258486065 1-9
+bower_components/core-drawer-panel/core-drawer-panel.css
+  s_675a58f7888efc::t_dccfc860716332 1-160
+bower_components/core-drawer-panel/core-drawer-panel.html
+  s_675a58f7888efc::t_c21a1e095249a5 1-418
+bower_components/core-drawer-panel/demo.html
+  s_675a58f7888efc::t_56a5023ca53937 1-68
+bower_components/core-drawer-panel/index.html
+  s_675a58f7888efc::t_4d947bbea36561 1-22
+bower_components/core-drawer-panel/metadata.html
+  s_675a58f7888efc::t_b0ca63fc555320 1-37
+bower_components/core-dropdown-menu/.bower.json
+  s_675a58f7888efc::t_f01a4765c1f680 1-30
+bower_components/core-dropdown-menu/README.md
+  s_675a58f7888efc::t_5b6c60c6493747 1-6
+bower_components/core-dropdown-menu/bower.json
+  s_675a58f7888efc::t_51af5e17b78a97 1-20
+bower_components/core-dropdown-menu/core-dropdown-menu.html
+  s_675a58f7888efc::t_4449be15414bb3 1-141
+bower_components/core-dropdown-menu/demo.html
+  s_675a58f7888efc::t_c7b33919f6ab59 1-191
+bower_components/core-dropdown-menu/index.html
+  s_675a58f7888efc::t_d47f0489210ed6 1-22
+bower_components/core-dropdown/.bower.json
+  s_675a58f7888efc::t_371de3ef397359 1-25
+bower_components/core-dropdown/README.md
+  s_675a58f7888efc::t_e18d4c835d53d1 1-6
+bower_components/core-dropdown/bower.json
+  s_675a58f7888efc::t_2dca74afc36064 1-15
+bower_components/core-dropdown/core-dropdown-base.html
+  s_675a58f7888efc::t_c3b45fa09119be 1-119
+bower_components/core-dropdown/core-dropdown.html
+  s_675a58f7888efc::t_5960b95309f3b3 1-313
+bower_components/core-dropdown/demo.html
+  s_675a58f7888efc::t_38f548de51c601 1-440
+bower_components/core-dropdown/index.html
+  s_675a58f7888efc::t_51c30a957cc994 1-22
+bower_components/core-elements/.bower.json
+  s_675a58f7888efc::t_9a68961106d7d4 1-61
+bower_components/core-elements/README.md
+  s_675a58f7888efc::t_4c0fde30a399bf 1-4
+bower_components/core-elements/bower.json
+  s_675a58f7888efc::t_8db97c32622114 1-51
+bower_components/core-elements/core-elements.html
+  s_675a58f7888efc::t_be1a6ad11528b9 1-59
+bower_components/core-elements/demo.html
+  s_675a58f7888efc::t_6cf0c0cbbbbd4e 1-109
+bower_components/core-elements/index.html
+  s_675a58f7888efc::t_e883e9c37cb64f 1-22
+bower_components/core-elements/metadata.html
+  s_675a58f7888efc::t_1197b05672e4f8 1-30
+bower_components/core-field/.bower.json
+  s_675a58f7888efc::t_e26c3a0829af5d 1-18
+bower_components/core-field/README.md
+  s_675a58f7888efc::t_6858cd11deeea3 1-7
+bower_components/core-field/bower.json
+  s_675a58f7888efc::t_cedb41b3e25f00 1-8
+bower_components/core-field/core-field.css
+  s_675a58f7888efc::t_07cb0fa216f8ca 1-38
+bower_components/core-field/core-field.html
+  s_675a58f7888efc::t_01a7e01fc49077 1-35
+bower_components/core-field/demo.html
+  s_675a58f7888efc::t_2a60771dfd3fbb 1-67
+bower_components/core-field/index.html
+  s_675a58f7888efc::t_da8f6a4d172c84 1-22
+bower_components/core-field/metadata.html
+  s_675a58f7888efc::t_89324df781d1b7 1-26
+bower_components/core-focusable/.bower.json
+  s_675a58f7888efc::t_c6e69305c66cc3 1-18
+bower_components/core-focusable/README.md
+  s_675a58f7888efc::t_5d58120bf1c370 1-6
+bower_components/core-focusable/bower.json
+  s_675a58f7888efc::t_9e86564e4af029 1-8
+bower_components/core-focusable/core-focusable.html
+  s_675a58f7888efc::t_6e3a8549903a27 1-4
+bower_components/core-focusable/core-focusable.js
+  s_675a58f7888efc::t_df1576498b6018 1-134
+bower_components/core-focusable/demo.html
+  s_675a58f7888efc::t_d2e9f3c778bf2d 1-109
+bower_components/core-focusable/polymer-mixin.js
+  s_675a58f7888efc::t_103bd71bf5d102 1-35
+bower_components/core-header-panel/.bower.json
+  s_675a58f7888efc::t_9b16022de12051 1-18
+bower_components/core-header-panel/README.md
+  s_675a58f7888efc::t_c97151994adc07 1-7
+bower_components/core-header-panel/bower.json
+  s_675a58f7888efc::t_499ed367831b10 1-8
+bower_components/core-header-panel/core-header-panel.css
+  s_675a58f7888efc::t_ffff5d89b94e8d 1-80
+bower_components/core-header-panel/core-header-panel.html
+  s_675a58f7888efc::t_c2c3e0f4d84625 1-277
+bower_components/core-header-panel/demo.html
+  s_675a58f7888efc::t_e1dba5819b0792 1-100
+bower_components/core-header-panel/index.html
+  s_675a58f7888efc::t_8841c1ccc4f182 1-23
+bower_components/core-header-panel/metadata.html
+  s_675a58f7888efc::t_e5ee54a3342278 1-37
+bower_components/core-icon-button/.bower.json
+  s_675a58f7888efc::t_ba15cf40232e4d 1-22
+bower_components/core-icon-button/README.md
+  s_675a58f7888efc::t_a739782a3c4c76 1-4
+bower_components/core-icon-button/bower.json
+  s_675a58f7888efc::t_5f41899715929e 1-12
+bower_components/core-icon-button/core-icon-button.css
+  s_675a58f7888efc::t_3b315a53ead0ac 1-75
+bower_components/core-icon-button/core-icon-button.html
+  s_675a58f7888efc::t_102f8457cff512 1-85
+bower_components/core-icon-button/demo.html
+  s_675a58f7888efc::t_46a0d799886054 1-35
+bower_components/core-icon-button/index.html
+  s_675a58f7888efc::t_2360d73b9c7c5a 1-22
+bower_components/core-icon-button/metadata.html
+  s_675a58f7888efc::t_b69b76ede7c2e7 1-20
+bower_components/core-icon/.bower.json
+  s_675a58f7888efc::t_d759ce6f7aa1e6 1-18
+bower_components/core-icon/README.md
+  s_675a58f7888efc::t_87e7357535ae5e 1-5
+bower_components/core-icon/bower.json
+  s_675a58f7888efc::t_5bb4610207ac7b 1-8
+bower_components/core-icon/core-icon.css
+  s_675a58f7888efc::t_6a25f1be856757 1-16
+bower_components/core-icon/core-icon.html
+  s_675a58f7888efc::t_27c90438966749 1-201
+bower_components/core-icon/demo.html
+  s_675a58f7888efc::t_56c968b564787a 1-57
+bower_components/core-icon/index.html
+  s_675a58f7888efc::t_cd239c41799a3f 1-22
+bower_components/core-icon/metadata.html
+  s_675a58f7888efc::t_e9dff2d15eb8f1 1-21
+bower_components/core-icons/.bower.json
+  s_675a58f7888efc::t_4956da25ff422f 1-24
+bower_components/core-icons/.gitignore
+  s_675a58f7888efc::t_b473fd2b43f5bc 1-2
+bower_components/core-icons/README.md
+  s_675a58f7888efc::t_386f46cbafc07e 1-11
+bower_components/core-icons/av-icons.html
+  s_675a58f7888efc::t_07b560a4b647b4 1-65
+bower_components/core-icons/bower.json
+  s_675a58f7888efc::t_9d92e4a9b5689e 1-14
+bower_components/core-icons/communication-icons.html
+  s_675a58f7888efc::t_07b448d8fc4d65 1-54
+bower_components/core-icons/core-icons.html
+  s_675a58f7888efc::t_7115e363f90b43 1-278
+bower_components/core-icons/demo.html
+  s_675a58f7888efc::t_c3382d3d8598bd 1-105
+bower_components/core-icons/device-icons.html
+  s_675a58f7888efc::t_430702a5cb53a4 1-90
+bower_components/core-icons/editor-icons.html
+  s_675a58f7888efc::t_e56ed5078b8814 1-67
+bower_components/core-icons/hardware-icons.html
+  s_675a58f7888efc::t_628872c72f3a04 1-56
+bower_components/core-icons/image-icons.html
+  s_675a58f7888efc::t_2144a096c413bb 1-152
+bower_components/core-icons/index.html
+  s_675a58f7888efc::t_7f8cc2607af5c6 1-22
+bower_components/core-icons/maps-icons.html
+  s_675a58f7888efc::t_b2e5a9363f6073 1-70
+bower_components/core-icons/notification-icons.html
+  s_675a58f7888efc::t_0c2839468af841 1-49
+bower_components/core-icons/social-icons.html
+  s_675a58f7888efc::t_815e02e6f8c6d6 1-39
+bower_components/core-iconset-svg/.bower.json
+  s_675a58f7888efc::t_0d47bb005be790 1-19
+bower_components/core-iconset-svg/README.md
+  s_675a58f7888efc::t_f34fcee133a5b2 1-7
+bower_components/core-iconset-svg/bower.json
+  s_675a58f7888efc::t_895bb10b27debf 1-9
+bower_components/core-iconset-svg/core-iconset-svg.html
+  s_675a58f7888efc::t_5b07b0d773c1a6 1-168
+bower_components/core-iconset-svg/demo.html
+  s_675a58f7888efc::t_c00eedf8f2c1fb 1-66
+bower_components/core-iconset-svg/index.html
+  s_675a58f7888efc::t_73d5136c29320d 1-22
+bower_components/core-iconset-svg/svg-sample-icons.html
+  s_675a58f7888efc::t_5997050b20a587 1-68
+bower_components/core-iconset/.bower.json
+  s_675a58f7888efc::t_492d3648448799 1-20
+bower_components/core-iconset/README.md
+  s_675a58f7888efc::t_1f2c9a0130eeee 1-4
+bower_components/core-iconset/bower.json
+  s_675a58f7888efc::t_bd1503f60d51cf 1-10
+bower_components/core-iconset/core-iconset.html
+  s_675a58f7888efc::t_7851f0aa4b7d78 1-241
+bower_components/core-iconset/demo.html
+  s_675a58f7888efc::t_b0599f71be731c 1-62
+bower_components/core-iconset/index.html
+  s_675a58f7888efc::t_c2778ca58660d7 1-22
+bower_components/core-image/.bower.json
+  s_675a58f7888efc::t_fc0100675406ed 1-18
+bower_components/core-image/README.md
+  s_675a58f7888efc::t_a097d8160dc5ad 1-7
+bower_components/core-image/bower.json
+  s_675a58f7888efc::t_4ab426b615fc18 1-8
+bower_components/core-image/core-image.css
+  s_675a58f7888efc::t_6c7d5fc071279f 1-23
+bower_components/core-image/core-image.html
+  s_675a58f7888efc::t_15c13ff1568e9b 1-257
+bower_components/core-image/demo.html
+  s_675a58f7888efc::t_6aced13c30c7b3 1-175
+bower_components/core-image/index.html
+  s_675a58f7888efc::t_95f86cb2ad89c2 1-22
+bower_components/core-image/metadata.html
+  s_675a58f7888efc::t_a96254dd2249d0 1-24
+bower_components/core-input/.bower.json
+  s_675a58f7888efc::t_43cc08ed0db720 1-20
+bower_components/core-input/README.md
+  s_675a58f7888efc::t_b6db50754ed404 1-5
+bower_components/core-input/bower.json
+  s_675a58f7888efc::t_f75c007b5b1614 1-10
+bower_components/core-input/core-input.css
+  s_675a58f7888efc::t_e35b128ab23b0f 1-41
+bower_components/core-input/core-input.html
+  s_675a58f7888efc::t_517d75bcd94647 1-148
+bower_components/core-input/demo.html
+  s_675a58f7888efc::t_d3a989793f15a0 1-63
+bower_components/core-input/index.html
+  s_675a58f7888efc::t_1741f5e10bc7b8 1-22
+bower_components/core-input/metadata.html
+  s_675a58f7888efc::t_42b46dbd6e6048 1-23
+bower_components/core-item/.bower.json
+  s_675a58f7888efc::t_5fd3ab53028a01 1-19
+bower_components/core-item/README.md
+  s_675a58f7888efc::t_17a49a62d92e11 1-4
+bower_components/core-item/bower.json
+  s_675a58f7888efc::t_1a06840803529d 1-9
+bower_components/core-item/core-item.css
+  s_675a58f7888efc::t_85f544efb9a6a4 1-45
+bower_components/core-item/core-item.html
+  s_675a58f7888efc::t_a72f4f15bf0628 1-73
+bower_components/core-item/demo.html
+  s_675a58f7888efc::t_8634a3cfc04aa5 1-92
+bower_components/core-item/index.html
+  s_675a58f7888efc::t_4e4ab3d0b174cd 1-22
+bower_components/core-item/metadata.html
+  s_675a58f7888efc::t_0cb75f02b423cc 1-24
+bower_components/core-label/.bower.json
+  s_675a58f7888efc::t_96d9d9114e168f 1-28
+bower_components/core-label/bower.json
+  s_675a58f7888efc::t_58d91abb335cd6 1-18
+bower_components/core-label/core-label.html
+  s_675a58f7888efc::t_bf32b220afab5b 1-124
+bower_components/core-label/demo.html
+  s_675a58f7888efc::t_93bbd05b104b71 1-147
+bower_components/core-label/index.html
+  s_675a58f7888efc::t_68564b85606edf 1-22
+bower_components/core-layout-grid/.bower.json
+  s_675a58f7888efc::t_7c10d438d8c1d2 1-18
+bower_components/core-layout-grid/README.md
+  s_675a58f7888efc::t_d456218bc6b8fa 1-4
+bower_components/core-layout-grid/bower.json
+  s_675a58f7888efc::t_082d3be7ed360b 1-8
+bower_components/core-layout-grid/core-layout-grid.html
+  s_675a58f7888efc::t_251133b3af3e68 1-350
+bower_components/core-layout-grid/demo.html
+  s_675a58f7888efc::t_f3a88e1041ca01 1-116
+bower_components/core-layout-grid/index.html
+  s_675a58f7888efc::t_1b3d36c3a16910 1-22
+bower_components/core-layout-grid/metadata.html
+  s_675a58f7888efc::t_0e2209b0d25737 1-22
+bower_components/core-layout-trbl/.bower.json
+  s_675a58f7888efc::t_20c93136964249 1-18
+bower_components/core-layout-trbl/README.md
+  s_675a58f7888efc::t_7c2df16573d2b4 1-4
+bower_components/core-layout-trbl/bower.json
+  s_675a58f7888efc::t_8df347232b6f2f 1-8
+bower_components/core-layout-trbl/core-layout-trbl.html
+  s_675a58f7888efc::t_3fe75dc1380d77 1-269
+bower_components/core-layout-trbl/core-slide.html
+  s_675a58f7888efc::t_14384c5210a32e 1-181
+bower_components/core-layout-trbl/demo.html
+  s_675a58f7888efc::t_b1085af462ac05 1-58
+bower_components/core-layout-trbl/index.html
+  s_675a58f7888efc::t_8e72c892339def 1-22
+bower_components/core-list/.bower.json
+  s_675a58f7888efc::t_49f978d423dc53 1-50
+bower_components/core-list/.bowerrc
+  s_675a58f7888efc::t_eb38517d7e06c3 1-3
+bower_components/core-list/.gitignore
+  s_675a58f7888efc::t_c4efda7b307dbb 1
+bower_components/core-list/README.md
+  s_675a58f7888efc::t_ff8c081743b147 1-4
+bower_components/core-list/bower.json
+  s_675a58f7888efc::t_59b393d36b990f 1-40
+bower_components/core-list/core-list.css
+  s_675a58f7888efc::t_191ef775ab44dc 1-27
+bower_components/core-list/core-list.html
+  s_675a58f7888efc::t_740dc5df314766 1-1316
+bower_components/core-list/demo.html
+  s_675a58f7888efc::t_79a49adf97def5 1-236
+bower_components/core-list/demos/bower.json
+  s_675a58f7888efc::t_c3cc08233caa14 1-40
+bower_components/core-list/demos/demo-data-500.json
+  s_675a58f7888efc::t_62a154305e90dd 1-11002
+bower_components/core-list/demos/demo-data-grouped-flat-short.json
+  s_675a58f7888efc::t_56a9fb8a18f32c 1-3615
+bower_components/core-list/demos/demo-data-grouped-short.json
+  s_675a58f7888efc::t_f4edf64fa91ee7 1-3544
+bower_components/core-list/demos/demo-data-groups-short.json
+  s_675a58f7888efc::t_7c2d7314e8db64 1
+bower_components/core-list/demos/demo-data-short.json
+  s_675a58f7888efc::t_f82778561a5696 1-902
+bower_components/core-list/demos/demo-data.json
+  s_675a58f7888efc::t_1b166a043459f4 1-89993
+bower_components/core-list/demos/demo-debug-grid.html
+  s_675a58f7888efc::t_344aa655a041f6 1-155
+bower_components/core-list/demos/demo-debug.html
+  s_675a58f7888efc::t_324701d8dc6996 1-159
+bower_components/core-list/demos/demo-flickr-grid-grouped.html
+  s_675a58f7888efc::t_af39fdac0af52d 1-165
+bower_components/core-list/demos/demo-flickr-grid.html
+  s_675a58f7888efc::t_db419bea66edd5 1-152
+bower_components/core-list/demos/demo-flickr-responsive.html
+  s_675a58f7888efc::t_3c135c8eeecc87 1-235
+bower_components/core-list/demos/demo-flickr.html
+  s_675a58f7888efc::t_85d651e714205f 1-148
+bower_components/core-list/demos/demo-grid-grouped.html
+  s_675a58f7888efc::t_2309268e0e4968 1-127
+bower_components/core-list/demos/demo-grid.html
+  s_675a58f7888efc::t_51fb660dd945de 1-98
+bower_components/core-list/demos/demo-messages-shp.html
+  s_675a58f7888efc::t_b62ddd8bbe3bae 1-223
+bower_components/core-list/demos/demo-messages.html
+  s_675a58f7888efc::t_4b182969544327 1-214
+bower_components/core-list/demos/demo-pages.html
+  s_675a58f7888efc::t_74949389dd0c21 1-230
+bower_components/core-list/demos/demo-resize.html
+  s_675a58f7888efc::t_0b0e6ac963641e 1-428
+bower_components/core-list/demos/demo-splitter.html
+  s_675a58f7888efc::t_6bddf336f3a169 1-241
+bower_components/core-list/demos/demo-variable.html
+  s_675a58f7888efc::t_12d6499671c383 1-132
+bower_components/core-list/index.html
+  s_675a58f7888efc::t_8e7e0854b163b3 1-22
+bower_components/core-localstorage/.bower.json
+  s_675a58f7888efc::t_9bafe4febeb5b8 1-21
+bower_components/core-localstorage/README.md
+  s_675a58f7888efc::t_ebc2384bd37ba0 1-4
+bower_components/core-localstorage/bower.json
+  s_675a58f7888efc::t_292956a72f9022 1-11
+bower_components/core-localstorage/core-localstorage.html
+  s_675a58f7888efc::t_a93ee2047b884e 1-127
+bower_components/core-localstorage/demo.html
+  s_675a58f7888efc::t_a2a29f44865d30 1-50
+bower_components/core-localstorage/index.html
+  s_675a58f7888efc::t_d7fa7ab096a623 1-22
+bower_components/core-media-query/.bower.json
+  s_675a58f7888efc::t_45a5f5d06fbc97 1-18
+bower_components/core-media-query/README.md
+  s_675a58f7888efc::t_027f30543e3a33 1-7
+bower_components/core-media-query/bower.json
+  s_675a58f7888efc::t_f5589e32237492 1-8
+bower_components/core-media-query/core-media-query.html
+  s_675a58f7888efc::t_c585026ef46055 1-87
+bower_components/core-media-query/demo.html
+  s_675a58f7888efc::t_520c8b62691567 1-44
+bower_components/core-media-query/index.html
+  s_675a58f7888efc::t_782bbd0f235dfc 1-22
+bower_components/core-menu-button/.bower.json
+  s_675a58f7888efc::t_69a66d34846d91 1-29
+bower_components/core-menu-button/README.md
+  s_675a58f7888efc::t_33d918567389e8 1-2
+bower_components/core-menu-button/bower.json
+  s_675a58f7888efc::t_c470b891e6450c 1-19
+bower_components/core-menu-button/core-menu-button.html
+  s_675a58f7888efc::t_c0599ca51149a3 1-85
+bower_components/core-menu-button/demo.html
+  s_675a58f7888efc::t_edad87048c967c 1-200
+bower_components/core-menu-button/index.html
+  s_675a58f7888efc::t_021d679fd068f5 1-22
+bower_components/core-menu-button/metadata.html
+  s_675a58f7888efc::t_153e90849bd4b4 1-26
+bower_components/core-menu/.bower.json
+  s_675a58f7888efc::t_8d14d6e13486ee 1-21
+bower_components/core-menu/README.md
+  s_675a58f7888efc::t_9e5e0872c33732 1-4
+bower_components/core-menu/bower.json
+  s_675a58f7888efc::t_99f21a21fe5dc5 1-11
+bower_components/core-menu/core-menu.css
+  s_675a58f7888efc::t_2f6a6200fca1b6 1-18
+bower_components/core-menu/core-menu.html
+  s_675a58f7888efc::t_76b8eb998d87f7 1-73
+bower_components/core-menu/core-submenu.css
+  s_675a58f7888efc::t_7f3c81e4020589 1-43
+bower_components/core-menu/core-submenu.html
+  s_675a58f7888efc::t_964ca156c22476 1-126
+bower_components/core-menu/demo.html
+  s_675a58f7888efc::t_5996912f06178e 1-101
+bower_components/core-menu/index.html
+  s_675a58f7888efc::t_a0485adaf429c4 1-22
+bower_components/core-menu/metadata.html
+  s_675a58f7888efc::t_fea787fa593b2e 1-62
+bower_components/core-meta/.bower.json
+  s_675a58f7888efc::t_1bd7316023aa58 1-18
+bower_components/core-meta/README.md
+  s_675a58f7888efc::t_689112dd0748fe 1-6
+bower_components/core-meta/bower.json
+  s_675a58f7888efc::t_df3f9e5535c1b5 1-8
+bower_components/core-meta/core-meta.html
+  s_675a58f7888efc::t_3a631a3c4d1b64 1-145
+bower_components/core-meta/demo.html
+  s_675a58f7888efc::t_35d5860e848e21 1-58
+bower_components/core-meta/index.html
+  s_675a58f7888efc::t_1ad24c4242b5f4 1-22
+bower_components/core-overlay/.bower.json
+  s_675a58f7888efc::t_5c6dd6404b2ea0 1-20
+bower_components/core-overlay/README.md
+  s_675a58f7888efc::t_a5ced2eb8ba74a 1-4
+bower_components/core-overlay/bower.json
+  s_675a58f7888efc::t_78626368ff1e42 1-10
+bower_components/core-overlay/core-key-helper.html
+  s_675a58f7888efc::t_e4cd02a3b2ca6c 1-22
+bower_components/core-overlay/core-overlay-layer.html
+  s_675a58f7888efc::t_4630e730866fdb 1-116
+bower_components/core-overlay/core-overlay.html
+  s_675a58f7888efc::t_b93b1a0726a2ae 1-776
+bower_components/core-overlay/demo.html
+  s_675a58f7888efc::t_83087c9a2fa018 1-155
+bower_components/core-overlay/gulpfile.js
+  s_675a58f7888efc::t_08fa417e9eb352 1-2
+bower_components/core-overlay/index.html
+  s_675a58f7888efc::t_7cee0d07221efd 1-22
+bower_components/core-overlay/tests/html/core-overlay-basic.html
+  s_675a58f7888efc::t_244553260a078d 1-127
+bower_components/core-overlay/tests/html/core-overlay-positioning-margin.html
+  s_675a58f7888efc::t_f35324528ec999 1-153
+bower_components/core-overlay/tests/html/core-overlay-positioning.html
+  s_675a58f7888efc::t_b958bcb0fb19bf 1-167
+bower_components/core-overlay/tests/html/core-overlay-quick-close.html
+  s_675a58f7888efc::t_2d6b2f1f1a39a4 1-45
+bower_components/core-overlay/tests/html/core-overlay-scroll.html
+  s_675a58f7888efc::t_d092589925a74e 1-130
+bower_components/core-overlay/tests/js/htmltests.js
+  s_675a58f7888efc::t_51e519b751a165 1-7
+bower_components/core-overlay/tests/runner.html
+  s_675a58f7888efc::t_b7847b47b40d71 1-14
+bower_components/core-overlay/tests/tests.json
+  s_675a58f7888efc::t_ee31a61b280f53 1-6
+bower_components/core-pages/.bower.json
+  s_675a58f7888efc::t_33b11fb79e4484 1-18
+bower_components/core-pages/README.md
+  s_675a58f7888efc::t_1cf0bef2deaa43 1-4
+bower_components/core-pages/bower.json
+  s_675a58f7888efc::t_ea51f68eef2792 1-8
+bower_components/core-pages/core-pages.css
+  s_675a58f7888efc::t_d5d06846aa48ef 1-30
+bower_components/core-pages/core-pages.html
+  s_675a58f7888efc::t_509f865672ccf6 1-44
+bower_components/core-pages/demo.html
+  s_675a58f7888efc::t_eb0a0a9fa52bc3 1-136
+bower_components/core-pages/index.html
+  s_675a58f7888efc::t_9f91e4381f05d0 1-22
+bower_components/core-pages/metadata.html
+  s_675a58f7888efc::t_f0b3de739730c2 1-25
+bower_components/core-range/.bower.json
+  s_675a58f7888efc::t_f10bc13acfd3bf 1-19
+bower_components/core-range/README.md
+  s_675a58f7888efc::t_9b16c981e2f0e8 1-2
+bower_components/core-range/bower.json
+  s_675a58f7888efc::t_083b321fa1664e 1-9
+bower_components/core-range/core-range.html
+  s_675a58f7888efc::t_309e4aa143b40f 1-108
+bower_components/core-range/demo.html
+  s_675a58f7888efc::t_3494f312eafb89 1-74
+bower_components/core-range/index.html
+  s_675a58f7888efc::t_647b4061a9a7e1 1-22
+bower_components/core-resizable/.bower.json
+  s_675a58f7888efc::t_2838d5e0e31513 1-18
+bower_components/core-resizable/README.md
+  s_675a58f7888efc::t_e7a64c8c1c70aa 1-4
+bower_components/core-resizable/bower.json
+  s_675a58f7888efc::t_3b122cea20cf44 1-8
+bower_components/core-resizable/core-resizable.html
+  s_675a58f7888efc::t_e70b0d5be2ead4 1-248
+bower_components/core-resizable/index.html
+  s_675a58f7888efc::t_86ca3a40cda995 1-22
+bower_components/core-scaffold/.bower.json
+  s_675a58f7888efc::t_2b25b79a265176 1-21
+bower_components/core-scaffold/README.md
+  s_675a58f7888efc::t_e4c3fcf147b369 1-4
+bower_components/core-scaffold/bower.json
+  s_675a58f7888efc::t_ba130fa8d8f536 1-11
+bower_components/core-scaffold/core-scaffold.html
+  s_675a58f7888efc::t_ea36e8ad0ea7ec 1-252
+bower_components/core-scaffold/demo.html
+  s_675a58f7888efc::t_86c36bbd1101c7 1-82
+bower_components/core-scaffold/index.html
+  s_675a58f7888efc::t_a4ac82495993cf 1-22
+bower_components/core-scaffold/metadata.html
+  s_675a58f7888efc::t_8eeafbd9641459 1-52
+bower_components/core-scroll-header-panel/.bower.json
+  s_675a58f7888efc::t_a6cb8602b0801f 1-23
+bower_components/core-scroll-header-panel/README.md
+  s_675a58f7888efc::t_c203d94b35d36b 1-4
+bower_components/core-scroll-header-panel/bower.json
+  s_675a58f7888efc::t_f28ae59d7f1cc3 1-13
+bower_components/core-scroll-header-panel/core-scroll-header-panel.css
+  s_675a58f7888efc::t_ffc03897e307e6 1-60
+bower_components/core-scroll-header-panel/core-scroll-header-panel.html
+  s_675a58f7888efc::t_79af842251e730 1-360
+bower_components/core-scroll-header-panel/demo.html
+  s_675a58f7888efc::t_ae897d1e8e1d57 1-112
+bower_components/core-scroll-header-panel/demos/demo1.html
+  s_675a58f7888efc::t_54bc65d965dfb7 1-81
+bower_components/core-scroll-header-panel/demos/demo2.html
+  s_675a58f7888efc::t_478855379512e2 1-83
+bower_components/core-scroll-header-panel/demos/demo3.html
+  s_675a58f7888efc::t_655ca8481b5018 1-82
+bower_components/core-scroll-header-panel/demos/demo4.html
+  s_675a58f7888efc::t_c565c526391798 1-110
+bower_components/core-scroll-header-panel/demos/demo5.html
+  s_675a58f7888efc::t_37d9533310fac3 1-110
+bower_components/core-scroll-header-panel/demos/demo6.html
+  s_675a58f7888efc::t_cc4b17dca2fb41 1-114
+bower_components/core-scroll-header-panel/demos/demo7.html
+  s_675a58f7888efc::t_40a6447c86981a 1-121
+bower_components/core-scroll-header-panel/demos/demo8.html
+  s_675a58f7888efc::t_f8a69162ea4320 1-123
+bower_components/core-scroll-header-panel/demos/demo9.html
+  s_675a58f7888efc::t_41f7a247695db7 1-101
+bower_components/core-scroll-header-panel/demos/lorem-ipsum.html
+  s_675a58f7888efc::t_15fcc82428c233 1-42
+bower_components/core-scroll-header-panel/demos/sample-content.html
+  s_675a58f7888efc::t_74df7c1a5ae3f2 1-62
+bower_components/core-scroll-header-panel/index.html
+  s_675a58f7888efc::t_eb447b00014abb 1-22
+bower_components/core-scroll-header-panel/metadata.html
+  s_675a58f7888efc::t_6d766ac41ae154 1-41
+bower_components/core-scroll-threshold/.bower.json
+  s_675a58f7888efc::t_64e8e804811b96 1-16
+bower_components/core-scroll-threshold/README.md
+  s_675a58f7888efc::t_9046b4acde984a 1-4
+bower_components/core-scroll-threshold/bower.json
+  s_675a58f7888efc::t_3654dcf6bb28fb 1-6
+bower_components/core-scroll-threshold/core-scroll-threshold.html
+  s_675a58f7888efc::t_20d9734c32494d 1-257
+bower_components/core-scroll-threshold/demo.html
+  s_675a58f7888efc::t_54b7547cda53db 1-73
+bower_components/core-scroll-threshold/index.html
+  s_675a58f7888efc::t_83a33592637b6f 1-22
+bower_components/core-scroll-threshold/metadata.html
+  s_675a58f7888efc::t_651d5e32ea53ed 1-24
+bower_components/core-selection/.bower.json
+  s_675a58f7888efc::t_04634429b3ed92 1-21
+bower_components/core-selection/README.md
+  s_675a58f7888efc::t_b011e82d12240e 1-4
+bower_components/core-selection/bower.json
+  s_675a58f7888efc::t_6a91aca1a24b3d 1-11
+bower_components/core-selection/core-selection.html
+  s_675a58f7888efc::t_1657c1c5c91444 1-149
+bower_components/core-selection/demo.html
+  s_675a58f7888efc::t_f0df5a0cb19cab 1-59
+bower_components/core-selection/index.html
+  s_675a58f7888efc::t_09c85a70d105f6 1-22
+bower_components/core-selector/.bower.json
+  s_675a58f7888efc::t_6b77338e2ca4eb 1-22
+bower_components/core-selector/.gitignore
+  s_675a58f7888efc::t_060365b64e208a 1-2
+bower_components/core-selector/README.md
+  s_675a58f7888efc::t_77cc642ecd37e7 1-7
+bower_components/core-selector/bower.json
+  s_675a58f7888efc::t_f96f6d87383d57 1-12
+bower_components/core-selector/core-selector.html
+  s_675a58f7888efc::t_10fb06701de90d 1-549
+bower_components/core-selector/demo.html
+  s_675a58f7888efc::t_47f94e0d18d834 1-106
+bower_components/core-selector/index.html
+  s_675a58f7888efc::t_e82b0e1cbd2735 1-22
+bower_components/core-selector/metadata.html
+  s_675a58f7888efc::t_86a836cd18e17e 1-20
+bower_components/core-shared-lib/.bower.json
+  s_675a58f7888efc::t_e764fd70fd9e7c 1-21
+bower_components/core-shared-lib/README.md
+  s_675a58f7888efc::t_5ad6f8fc7ce27d 1-4
+bower_components/core-shared-lib/bower.json
+  s_675a58f7888efc::t_c6b83807edf95f 1-11
+bower_components/core-shared-lib/core-shared-lib.html
+  s_675a58f7888efc::t_817762eb31f8a3 1-151
+bower_components/core-shared-lib/demo.html
+  s_675a58f7888efc::t_e06a2ae7932969 1-33
+bower_components/core-shared-lib/index.html
+  s_675a58f7888efc::t_93b689ac20f81e 1-22
+bower_components/core-shared-lib/tests/html/core-shared-lib.html
+  s_675a58f7888efc::t_4b150ca1ff46ee 1-47
+bower_components/core-shared-lib/tests/js/htmltests.js
+  s_675a58f7888efc::t_1d829aa21f7b47 1-3
+bower_components/core-shared-lib/tests/runner.html
+  s_675a58f7888efc::t_bc92f204f1353d 1-14
+bower_components/core-shared-lib/tests/tests.json
+  s_675a58f7888efc::t_9ce73c027e9050 1-6
+bower_components/core-signals/.bower.json
+  s_675a58f7888efc::t_3aaab645db176a 1-18
+bower_components/core-signals/README.md
+  s_675a58f7888efc::t_abab7b35a19abf 1-4
+bower_components/core-signals/bower.json
+  s_675a58f7888efc::t_30a18c8fa12e00 1-8
+bower_components/core-signals/core-signals.html
+  s_675a58f7888efc::t_b665955172a947 1-84
+bower_components/core-signals/demo.html
+  s_675a58f7888efc::t_2f14dce0df9f74 1-53
+bower_components/core-signals/index.html
+  s_675a58f7888efc::t_d08b3c0adbf074 1-22
+bower_components/core-splitter/.bower.json
+  s_675a58f7888efc::t_1eacabf8017fac 1-19
+bower_components/core-splitter/README.md
+  s_675a58f7888efc::t_15888267a2f1b5 1-4
+bower_components/core-splitter/bower.json
+  s_675a58f7888efc::t_c518f97f1e2e06 1-9
+bower_components/core-splitter/core-splitter.css
+  s_675a58f7888efc::t_3946ebe525ba2c 1-27
+bower_components/core-splitter/core-splitter.html
+  s_675a58f7888efc::t_bb03be2b4f9820 1-163
+bower_components/core-splitter/demo.html
+  s_675a58f7888efc::t_e3cef57708cc18 1-76
+bower_components/core-splitter/handle-h.svg
+  s_675a58f7888efc::t_3c9e00e0377958 1-4
+bower_components/core-splitter/handle.svg
+  s_675a58f7888efc::t_ae6f0df10b161c 1-4
+bower_components/core-splitter/index.html
+  s_675a58f7888efc::t_12782ab182d132 1-22
+bower_components/core-style/.bower.json
+  s_675a58f7888efc::t_8ab55d74fc893d 1-18
+bower_components/core-style/README.md
+  s_675a58f7888efc::t_b1c419d4321e6e 1-4
+bower_components/core-style/bower.json
+  s_675a58f7888efc::t_1d0029f71643f0 1-8
+bower_components/core-style/core-style.html
+  s_675a58f7888efc::t_2125de90a9a770 1-387
+bower_components/core-style/demo.html
+  s_675a58f7888efc::t_daa6b4c2282c95 1-58
+bower_components/core-style/elements.html
+  s_675a58f7888efc::t_cd914bb5392a41 1-55
+bower_components/core-style/index.html
+  s_675a58f7888efc::t_91182f205b57ef 1-22
+bower_components/core-style/my-theme.html
+  s_675a58f7888efc::t_83f52adda3c87f 1-73
+bower_components/core-tests/.bower.json
+  s_675a58f7888efc::t_26538d9c278c75 1-18
+bower_components/core-tests/README.md
+  s_675a58f7888efc::t_d20630aa2ef8cb 1-7
+bower_components/core-tests/bower.json
+  s_675a58f7888efc::t_a462c08c44512c 1-8
+bower_components/core-tests/runner.html
+  s_675a58f7888efc::t_e0d329a59443b7 1-29
+bower_components/core-tests/tests/core-ajax.html
+  s_675a58f7888efc::t_01506f5e092ac0 1-49
+bower_components/core-tests/tests/core-collapse.html
+  s_675a58f7888efc::t_1ba63a6b43f146 1-68
+bower_components/core-tests/tests/core-localstorage.html
+  s_675a58f7888efc::t_a3f17b5900b380 1-38
+bower_components/core-tests/tests/core-selection-multi.html
+  s_675a58f7888efc::t_d866821f7cae08 1-55
+bower_components/core-tests/tests/core-selection.html
+  s_675a58f7888efc::t_36e98e7718d7a3 1-54
+bower_components/core-tests/tests/core-selector-activate-event.html
+  s_675a58f7888efc::t_c73832e15c04b0 1-50
+bower_components/core-tests/tests/core-selector-basic.html
+  s_675a58f7888efc::t_4257803a2f1283 1-105
+bower_components/core-tests/tests/core-selector-multi.html
+  s_675a58f7888efc::t_1eb4c7b9fd47f4 1-86
+bower_components/core-tests/tests/core-shared-lib.html
+  s_675a58f7888efc::t_b72fba88d7eaa4 1-48
+bower_components/core-tests/tests/tests.html
+  s_675a58f7888efc::t_9331f112f2f38a 1-46
+bower_components/core-toolbar/.bower.json
+  s_675a58f7888efc::t_5e7391df9c2297 1-19
+bower_components/core-toolbar/README.md
+  s_675a58f7888efc::t_c70f1452e836e6 1-7
+bower_components/core-toolbar/bower.json
+  s_675a58f7888efc::t_7cd68d27756229 1-9
+bower_components/core-toolbar/core-toolbar.css
+  s_675a58f7888efc::t_fd235712683a94 1-117
+bower_components/core-toolbar/core-toolbar.html
+  s_675a58f7888efc::t_1c934ed89302c3 1-155
+bower_components/core-toolbar/demo.html
+  s_675a58f7888efc::t_419bff75f5e1b1 1-119
+bower_components/core-toolbar/index.html
+  s_675a58f7888efc::t_402e8ef52b9a91 1-22
+bower_components/core-toolbar/metadata.html
+  s_675a58f7888efc::t_ffb74fdcef6ad9 1-28
+bower_components/core-tooltip/.bower.json
+  s_675a58f7888efc::t_77c8703bac3d5c 1-25
+bower_components/core-tooltip/README.md
+  s_675a58f7888efc::t_1bd8c378c150f0 1-4
+bower_components/core-tooltip/bower.json
+  s_675a58f7888efc::t_b46becb1dc14c1 1-15
+bower_components/core-tooltip/core-tooltip.css
+  s_675a58f7888efc::t_0ebd4c2b9ef9c9 1-104
+bower_components/core-tooltip/core-tooltip.html
+  s_675a58f7888efc::t_1bb34f06a487da 1-217
+bower_components/core-tooltip/demo.html
+  s_675a58f7888efc::t_a8b4575b4a0350 1-212
+bower_components/core-tooltip/index.html
+  s_675a58f7888efc::t_35e7fbeda2b193 1-23
+bower_components/core-tooltip/metadata.html
+  s_675a58f7888efc::t_358b5f08a26310 1-20
+bower_components/core-transition/.bower.json
+  s_675a58f7888efc::t_c9a23fe12eaa8d 1-19
+bower_components/core-transition/README.md
+  s_675a58f7888efc::t_6ca75d9c15e74a 1-2
+bower_components/core-transition/bower.json
+  s_675a58f7888efc::t_c3c81e32ed0e2f 1-9
+bower_components/core-transition/core-transition-css.html
+  s_675a58f7888efc::t_dabb2bd6aabb28 1-220
+bower_components/core-transition/core-transition-overlay.css
+  s_675a58f7888efc::t_b79c0ffc18772e 1-46
+bower_components/core-transition/core-transition.html
+  s_675a58f7888efc::t_526805d0afac4a 1-140
+bower_components/core-transition/demo.html
+  s_675a58f7888efc::t_8e47fd4f650bda 1-87
+bower_components/core-transition/index.html
+  s_675a58f7888efc::t_96fc1e26102393 1-22
+bower_components/font-roboto/.bower.json
+  s_675a58f7888efc::t_d916c8ba6732dd 1-14
+bower_components/font-roboto/roboto.html
+  s_675a58f7888efc::t_0b4675fd8b3dc6 1-9
+bower_components/google-analytics/.bower.json
+  s_675a58f7888efc::t_0025f5f63573c3 1-37
+bower_components/google-analytics/README.md
+  s_675a58f7888efc::t_c458b036d15981 1-65
+bower_components/google-analytics/bower.json
+  s_675a58f7888efc::t_a0d602b926972e 1-28
+bower_components/google-analytics/demo.html
+  s_675a58f7888efc::t_68f0a99c49c5ab 1-19
+bower_components/google-analytics/google-analytics.html
+  s_675a58f7888efc::t_7ef21e30daca3c 1-22
+bower_components/google-code-prettify/.bower.json
+  s_675a58f7888efc::t_dac6c8af291885 1-26
+bower_components/google-code-prettify/.npmignore
+  s_675a58f7888efc::t_628d9cbf29ba47 1-5
+bower_components/google-code-prettify/CHANGES.html
+  s_675a58f7888efc::t_b3b342599ec102 1-172
+bower_components/google-code-prettify/COPYING
+  s_675a58f7888efc::t_c40ee9f3df1a6a 1-191
+bower_components/google-code-prettify/README-zh-Hans.html
+  s_675a58f7888efc::t_7b1c0603d64415 1-143
+bower_components/google-code-prettify/README.html
+  s_675a58f7888efc::t_53c95ec40f6dc0 1-233
+bower_components/google-code-prettify/README.md
+  s_675a58f7888efc::t_8cfecc32110683 1-54
+bower_components/google-code-prettify/bin/prettify.min.css
+  s_675a58f7888efc::t_b92ade46a606fe 1
+bower_components/google-code-prettify/bin/prettify.min.js
+  s_675a58f7888efc::t_f2a38c1e64e755 1-30
+bower_components/google-code-prettify/bin/run_prettify.min.js
+  s_675a58f7888efc::t_29f13b8c0f16f5 1-34
+bower_components/google-code-prettify/bower.json
+  s_675a58f7888efc::t_b4481a7853ed88 1-16
+bower_components/google-code-prettify/examples/quine.html
+  s_675a58f7888efc::t_477f8863d2eba5 1-55
+bower_components/google-code-prettify/package.json
+  s_675a58f7888efc::t_34d06f93692038 1-5
+bower_components/google-code-prettify/src/lang-apollo.js
+  s_675a58f7888efc::t_de293a617ca05c 1-51
+bower_components/google-code-prettify/src/lang-basic.js
+  s_675a58f7888efc::t_a1b9b3072f19a4 1-32
+bower_components/google-code-prettify/src/lang-clj.js
+  s_675a58f7888efc::t_e7f84f5888a2fb 1-64
+bower_components/google-code-prettify/src/lang-css.js
+  s_675a58f7888efc::t_924f80d30ebc19 1-159
+bower_components/google-code-prettify/src/lang-dart.js
+  s_675a58f7888efc::t_536fef560008eb 1-88
+bower_components/google-code-prettify/src/lang-erlang.js
+  s_675a58f7888efc::t_2ec0b2935b172e 1-92
+bower_components/google-code-prettify/src/lang-go.js
+  s_675a58f7888efc::t_5179ba01cfcf10 1-58
+bower_components/google-code-prettify/src/lang-hs.js
+  s_675a58f7888efc::t_a65b7dc9261b2a 1-101
+bower_components/google-code-prettify/src/lang-lisp.js
+  s_675a58f7888efc::t_d44d5ddae10c34 1-94
+bower_components/google-code-prettify/src/lang-llvm.js
+  s_675a58f7888efc::t_4bdf70c1939de6 1-61
+bower_components/google-code-prettify/src/lang-lua.js
+  s_675a58f7888efc::t_3772d791441808 1-59
+bower_components/google-code-prettify/src/lang-matlab.js
+  s_675a58f7888efc::t_ff70953baa2d1e 1-180
+bower_components/google-code-prettify/src/lang-ml.js
+  s_675a58f7888efc::t_7b8208dbf278f5 1-56
+bower_components/google-code-prettify/src/lang-mumps.js
+  s_675a58f7888efc::t_b8c093009152dd 1-139
+bower_components/google-code-prettify/src/lang-n.js
+  s_675a58f7888efc::t_caf3000ec966a6 1-65
+bower_components/google-code-prettify/src/lang-pascal.js
+  s_675a58f7888efc::t_a46a0e531667f4 1-32
+bower_components/google-code-prettify/src/lang-proto.js
+  s_675a58f7888efc::t_aa014d6a623f90 1-35
+bower_components/google-code-prettify/src/lang-r.js
+  s_675a58f7888efc::t_33dbcc1e455f66 1-57
+bower_components/google-code-prettify/src/lang-rd.js
+  s_675a58f7888efc::t_c0eb27ad2b12f5 1-47
+bower_components/google-code-prettify/src/lang-scala.js
+  s_675a58f7888efc::t_7ed2032ef0eb86 1-54
+bower_components/google-code-prettify/src/lang-sql.js
+  s_675a58f7888efc::t_1f7fc693d142d2 1-58
+bower_components/google-code-prettify/src/lang-tcl.js
+  s_675a58f7888efc::t_1ceca13b66b89b 1-62
+bower_components/google-code-prettify/src/lang-tex.js
+  s_675a58f7888efc::t_5de586ee0bb180 1-46
+bower_components/google-code-prettify/src/lang-vb.js
+  s_675a58f7888efc::t_db352f066355d0 1-66
+bower_components/google-code-prettify/src/lang-vhdl.js
+  s_675a58f7888efc::t_0950129b7f06f9 1-34
+bower_components/google-code-prettify/src/lang-wiki.js
+  s_675a58f7888efc::t_baaaa8035f5e2d 1-53
+bower_components/google-code-prettify/src/lang-xq.js
+  s_675a58f7888efc::t_daba1bf1e5813f 1-67
+bower_components/google-code-prettify/src/lang-yaml.js
+  s_675a58f7888efc::t_b7a6d1e143972d 1-27
+bower_components/google-code-prettify/src/prettify.css
+  s_675a58f7888efc::t_804819c8414f12 1-52
+bower_components/google-code-prettify/src/prettify.js
+  s_675a58f7888efc::t_cf31eefebde929 1-1655
+bower_components/google-code-prettify/src/run_prettify.js
+  s_675a58f7888efc::t_4e0cf03a67e7f0 1-1905
+bower_components/google-code-prettify/styles/demo.html
+  s_675a58f7888efc::t_c59f510bc35799 1-61
+bower_components/google-code-prettify/styles/desert.css
+  s_675a58f7888efc::t_b45d6b0e3e964d 1-34
+bower_components/google-code-prettify/styles/doxy.css
+  s_675a58f7888efc::t_2ca50103f63c63 1-64
+bower_components/google-code-prettify/styles/index.html
+  s_675a58f7888efc::t_0764030eabafa2 1-89
+bower_components/google-code-prettify/styles/sons-of-obsidian.css
+  s_675a58f7888efc::t_9f8cc890abb1fe 1-118
+bower_components/google-code-prettify/styles/sunburst.css
+  s_675a58f7888efc::t_85a38b0564df32 1-51
+bower_components/i18next/.bower.json
+  s_675a58f7888efc::t_f1120f9d5b6326 1-30
+bower_components/i18next/README.md
+  s_675a58f7888efc::t_6ffee00634f4ad 1-154
+bower_components/i18next/bower.json
+  s_675a58f7888efc::t_44bd5a37d6743b 1-20
+bower_components/i18next/i18next.amd.js
+  s_675a58f7888efc::t_4c4a71e1cb8e3d 1-2109
+bower_components/i18next/i18next.amd.min.js
+  s_675a58f7888efc::t_ae519362358a64 1-5
+bower_components/i18next/i18next.amd.withJQuery.js
+  s_675a58f7888efc::t_942826e578159f 1-2113
+bower_components/i18next/i18next.amd.withJQuery.min.js
+  s_675a58f7888efc::t_eab4402bd42cf9 1-5
+bower_components/i18next/i18next.js
+  s_675a58f7888efc::t_1898941a38443c 1-2122
+bower_components/i18next/i18next.min.js
+  s_675a58f7888efc::t_9e9804cffd3269 1-5
+bower_components/i18next/license
+  s_675a58f7888efc::t_8e075142085dc2 1-19
+bower_components/i18next/releasenotes.md
+  s_675a58f7888efc::t_1adea2f8fbcda6 1-227
+bower_components/i18next/typescript/i18next.d.ts
+  s_675a58f7888efc::t_df661d97eec05b 1-127
+bower_components/i18next/typescript/lib/jquery.d.ts
+  s_675a58f7888efc::t_1d1cdd7de538a1 1-758
+bower_components/i18next/typescript/lib/mocha.d.ts
+  s_675a58f7888efc::t_f420025f16cb9c 1-44
+bower_components/i18next/typescript/lib/sinon.d.ts
+  s_675a58f7888efc::t_364c514fba022d 1-33
+bower_components/i18next/typescript/tests/i18next.d.tests.ts
+  s_675a58f7888efc::t_6204a1a6d435a9 1-1359
+bower_components/marked-element/.bower.json
+  s_675a58f7888efc::t_34b573d33cfdcb 1-19
+bower_components/marked-element/README.md
+  s_675a58f7888efc::t_cedeca381e2fe9 1-7
+bower_components/marked-element/bower.json
+  s_675a58f7888efc::t_676fd32f51f6e7 1-9
+bower_components/marked-element/demo.html
+  s_675a58f7888efc::t_4201e4077594b3 1-52
+bower_components/marked-element/index.html
+  s_675a58f7888efc::t_4849ec6c645fcb 1-22
+bower_components/marked-element/marked-element.html
+  s_675a58f7888efc::t_2fa01bf08c92a7 1-54
+bower_components/marked-element/marked-import.html
+  s_675a58f7888efc::t_39af6b40e37164 1-10
+bower_components/marked/.agents/skills/review-pr/SKILL.md
+  s_675a58f7888efc::t_e35051412a46be 1-307
+bower_components/marked/.agents/skills/review-pr/scripts/check-spec-outputs.mjs
+  s_675a58f7888efc::t_ae86a36c8a6bfa 1-684
+bower_components/marked/.agents/skills/review-pr/scripts/compare-pr.mjs
+  s_675a58f7888efc::t_7d6d2684728ec7 1-297
+bower_components/marked/.bower.json
+  s_675a58f7888efc::t_3c4107cdcde16f 1-14
+bower_components/marked/.devcontainer/devcontainer.json
+  s_675a58f7888efc::t_f9c6bcaa8bed89 1-18
+bower_components/marked/.editorconfig
+  s_675a58f7888efc::t_e02b639b8f4446 1-16
+bower_components/marked/.gitattributes
+  s_675a58f7888efc::t_0cdd1116d0a2a5 1-3
+bower_components/marked/.github/ISSUE_TEMPLATE.md
+  s_675a58f7888efc::t_0797670b3868ab 1-42
+bower_components/marked/.github/ISSUE_TEMPLATE/Bug_report.md
+  s_675a58f7888efc::t_6f5de9ff754956 1-28
+bower_components/marked/.github/ISSUE_TEMPLATE/Feature_request.md
+  s_675a58f7888efc::t_08ad1622865372 1-14
+bower_components/marked/.github/ISSUE_TEMPLATE/Proposal.md
+  s_675a58f7888efc::t_2867cd6e41ed90 1-11
+bower_components/marked/.github/PULL_REQUEST_TEMPLATE.md
+  s_675a58f7888efc::t_385f2490a0953a 1-50
+bower_components/marked/.github/PULL_REQUEST_TEMPLATE/badges.md
+  s_675a58f7888efc::t_8ddb56b586d195 1-50
+bower_components/marked/.github/dependabot.yml
+  s_675a58f7888efc::t_344aaeb77b1510 1-11
+bower_components/marked/.github/workflows/tests.yml
+  s_675a58f7888efc::t_d123d03f3509e7 1-107
+bower_components/marked/.gitignore
+  s_675a58f7888efc::t_a816baca784800 1-11
+bower_components/marked/.releaserc.json
+  s_675a58f7888efc::t_bf8f76558bfd5b 1-12
+bower_components/marked/AGENTS.md
+  s_675a58f7888efc::t_c34db11be693b4 1-170
+bower_components/marked/CHANGELOG.md
+  s_675a58f7888efc::t_113814ed35624e 1
+bower_components/marked/LICENSE
+  s_675a58f7888efc::t_26489cce2e2470 1-44
+bower_components/marked/README.md
+  s_675a58f7888efc::t_aea957434e93c1 1-117
+bower_components/marked/SECURITY.md
+  s_675a58f7888efc::t_ab10621286034e 1-19
+bower_components/marked/api/dingus.js
+  s_675a58f7888efc::t_ff078bb85ddbf8 1-19
+bower_components/marked/bin/main.js
+  s_675a58f7888efc::t_a3409fd185b631 1-348
+bower_components/marked/bin/marked.js
+  s_675a58f7888efc::t_5ced7be6c5c806 1-16
+bower_components/marked/docs/.eslintrc.json
+  s_675a58f7888efc::t_479adcdbe16960 1-30
+bower_components/marked/docs/AUTHORS.md
+  s_675a58f7888efc::t_0ae06c11e1beb7 1-277
+bower_components/marked/docs/CODE_OF_CONDUCT.md
+  s_675a58f7888efc::t_fad91d79e1225d 1-74
+bower_components/marked/docs/CONTRIBUTING.md
+  s_675a58f7888efc::t_c0257845d3d63d 1-120
+bower_components/marked/docs/INDEX.md
+  s_675a58f7888efc::t_213702603863bd 1-170
+bower_components/marked/docs/PUBLISHING.md
+  s_675a58f7888efc::t_db1ad2b68f694d 1-17
+bower_components/marked/docs/USING_ADVANCED.md
+  s_675a58f7888efc::t_d8480ba793bd2f 1-351
+bower_components/marked/docs/USING_PRO.md
+  s_675a58f7888efc::t_cc597bbc8b9378 1-885
+bower_components/marked/docs/_document.html
+  s_675a58f7888efc::t_1dca465dc54ca9 1-479
+bower_components/marked/docs/broken.md
+  s_675a58f7888efc::t_f0ba916c95b812 1-426
+bower_components/marked/docs/build.js
+  s_675a58f7888efc::t_7a63474e38186e 1-117
+bower_components/marked/docs/css/hljs-github-dark.css
+  s_675a58f7888efc::t_77e34e4b9ebc6e 1-191
+bower_components/marked/docs/css/hljs-github.css
+  s_675a58f7888efc::t_2a50b275b184d2 1-191
+bower_components/marked/docs/css/shared.css
+  s_675a58f7888efc::t_96fe55e3c6721c 1-35
+bower_components/marked/docs/css/style.css
+  s_675a58f7888efc::t_24657a7f131232 1-234
+bower_components/marked/docs/demo/demo.css
+  s_675a58f7888efc::t_58ecf1f6a4d86b 1-248
+bower_components/marked/docs/demo/demo.js
+  s_675a58f7888efc::t_767823f3204db2 1-617
+bower_components/marked/docs/demo/index.html
+  s_675a58f7888efc::t_36e2ae89a6d6ef 1-145
+bower_components/marked/docs/demo/initial.md
+  s_675a58f7888efc::t_16b150e9462350 1-36
+bower_components/marked/docs/demo/preview.html
+  s_675a58f7888efc::t_f090e96a7b0155 1-100
+bower_components/marked/docs/demo/quickref.md
+  s_675a58f7888efc::t_d1213d0d9aa0fe 1-171
+bower_components/marked/docs/demo/worker.js
+  s_675a58f7888efc::t_e055004c2b388a 1-239
+bower_components/marked/docs/img/copy-icon.svg
+  s_675a58f7888efc::t_bc76e98f70370d 1-60
+bower_components/marked/docs/img/logo-black-and-white.svg
+  s_675a58f7888efc::t_3843bb7fc420c7 1-133
+bower_components/marked/docs/img/logo-black.svg
+  s_675a58f7888efc::t_07e4115689ac8b 1
+bower_components/marked/docs/js/index.js
+  s_675a58f7888efc::t_db4f3cd25b5cc1 1-293
+bower_components/marked/esbuild.config.js
+  s_675a58f7888efc::t_cc347a2fd6a419 1-50
+bower_components/marked/eslint.config.js
+  s_675a58f7888efc::t_203e9edbb606a7 1-8
+bower_components/marked/man/marked.1.md
+  s_675a58f7888efc::t_7669ac880c8cf8 1-99
+bower_components/marked/package-lock.json
+  s_675a58f7888efc::t_aa7ce18f6c1cd4 1-11060
+bower_components/marked/package.json
+  s_675a58f7888efc::t_83e81344f30389 1-101
+bower_components/marked/src/Hooks.ts
+  s_675a58f7888efc::t_571ba949bccb45 1-69
+bower_components/marked/src/Instance.ts
+  s_675a58f7888efc::t_068965eb53bb25 1-454
+bower_components/marked/src/Lexer.ts
+  s_675a58f7888efc::t_ff5cd1ba64253a 1-766
+bower_components/marked/src/MarkedOptions.ts
+  s_675a58f7888efc::t_373d8db9d3cd55 1-150
+bower_components/marked/src/Parser.ts
+  s_675a58f7888efc::t_a8896148b3534c 1-208
+bower_components/marked/src/Renderer.ts
+  s_675a58f7888efc::t_688b6378615574 1-248
+bower_components/marked/src/TextRenderer.ts
+  s_675a58f7888efc::t_2fb04b9bd7de2b 1-50
+bower_components/marked/src/Tokenizer.ts
+  s_675a58f7888efc::t_8aec81d77f5e76 1-1540
+bower_components/marked/src/Tokens.ts
+  s_675a58f7888efc::t_15366496038a08 1-226
+bower_components/marked/src/defaults.ts
+  s_675a58f7888efc::t_3b32c10c6d80bf 1-25
+bower_components/marked/src/helpers.ts
+  s_675a58f7888efc::t_a99b42edfcd9f2 1-452
+bower_components/marked/src/marked.ts
+  s_675a58f7888efc::t_929bc673b8c270 1-172
+bower_components/marked/src/rules.ts
+  s_675a58f7888efc::t_4fa8f6e90cba94 1-743
+bower_components/marked/tsconfig-type-test.json
+  s_675a58f7888efc::t_08056b1b9813d3 1-13
+bower_components/marked/tsconfig.json
+  s_675a58f7888efc::t_11213dd9ad39d8 1-17
+bower_components/marked/vercel.json
+  s_675a58f7888efc::t_2c84c5a6a9f780 1-3
+bower_components/paper-button/.bower.json
+  s_675a58f7888efc::t_87b0181e32b898 1-26
+bower_components/paper-button/README.md
+  s_675a58f7888efc::t_932acad4420a3e 1-7
+bower_components/paper-button/bower.json
+  s_675a58f7888efc::t_2e17f3703eeae7 1-16
+bower_components/paper-button/demo.html
+  s_675a58f7888efc::t_27d4ba49e1be18 1-157
+bower_components/paper-button/index.html
+  s_675a58f7888efc::t_4b25a4c4d0c15f 1-22
+bower_components/paper-button/metadata.html
+  s_675a58f7888efc::t_a55c9c4afb2ad6 1-17
+bower_components/paper-button/paper-button-base.html
+  s_675a58f7888efc::t_106799f7255f15 1-164
+bower_components/paper-button/paper-button.html
+  s_675a58f7888efc::t_5789c6a3ec05dd 1-197
+bower_components/paper-checkbox/.bower.json
+  s_675a58f7888efc::t_b8c1d8e02a58fe 1-27
+bower_components/paper-checkbox/README.md
+  s_675a58f7888efc::t_b601c25c2577b5 1-7
+bower_components/paper-checkbox/bower.json
+  s_675a58f7888efc::t_fa2f22944b3fb8 1-17
+bower_components/paper-checkbox/demo.html
+  s_675a58f7888efc::t_246d85ebf1bb10 1-130
+bower_components/paper-checkbox/index.html
+  s_675a58f7888efc::t_75dcf8286af4d6 1-22
+bower_components/paper-checkbox/metadata.html
+  s_675a58f7888efc::t_23647501ef8407 1-17
+bower_components/paper-checkbox/paper-checkbox.css
+  s_675a58f7888efc::t_043f31edadb59a 1-144
+bower_components/paper-checkbox/paper-checkbox.html
+  s_675a58f7888efc::t_b9ae8fc2221a09 1-102
+bower_components/paper-dialog/.bower.json
+  s_675a58f7888efc::t_f448bb465865a3 1-22
+bower_components/paper-dialog/.gitignore
+  s_675a58f7888efc::t_92e3e6f123aa05 1
+bower_components/paper-dialog/README.md
+  s_675a58f7888efc::t_cb45b5abdb9ec6 1-4
+bower_components/paper-dialog/bower.json
+  s_675a58f7888efc::t_b5aa0c04025c2a 1-12
+bower_components/paper-dialog/demo.html
+  s_675a58f7888efc::t_e3c422066ca1e5 1-278
+bower_components/paper-dialog/index.html
+  s_675a58f7888efc::t_66bc700c4a84b6 1-22
+bower_components/paper-dialog/paper-action-dialog.html
+  s_675a58f7888efc::t_feffcdadce2195 1-104
+bower_components/paper-dialog/paper-dialog-base.html
+  s_675a58f7888efc::t_91f9c5ab03d002 1-81
+bower_components/paper-dialog/paper-dialog-transition.css
+  s_675a58f7888efc::t_7f28bd70785085 1-59
+bower_components/paper-dialog/paper-dialog-transition.html
+  s_675a58f7888efc::t_3167394033eedb 1-27
+bower_components/paper-dialog/paper-dialog.html
+  s_675a58f7888efc::t_f8476d6a8053f0 1-101
+bower_components/paper-dropdown-menu/.bower.json
+  s_675a58f7888efc::t_93383a69f40e9d 1-27
+bower_components/paper-dropdown-menu/README.md
+  s_675a58f7888efc::t_f6708e46ae3b23 1-6
+bower_components/paper-dropdown-menu/bower.json
+  s_675a58f7888efc::t_036a27f3135e35 1-17
+bower_components/paper-dropdown-menu/demo.html
+  s_675a58f7888efc::t_39362a5c69deb2 1-211
+bower_components/paper-dropdown-menu/index.html
+  s_675a58f7888efc::t_a8945c0ec5bb35 1-22
+bower_components/paper-dropdown-menu/paper-dropdown-menu.css
+  s_675a58f7888efc::t_639a5436206080 1-44
+bower_components/paper-dropdown-menu/paper-dropdown-menu.html
+  s_675a58f7888efc::t_879532c9abaca1 1-184
+bower_components/paper-dropdown/.bower.json
+  s_675a58f7888efc::t_5da9902860526c 1-29
+bower_components/paper-dropdown/README.md
+  s_675a58f7888efc::t_715665765be0c9 1-6
+bower_components/paper-dropdown/bower.json
+  s_675a58f7888efc::t_0855e477c691d3 1-19
+bower_components/paper-dropdown/demo.html
+  s_675a58f7888efc::t_0e97b5f20746cb 1-456
+bower_components/paper-dropdown/index.html
+  s_675a58f7888efc::t_e028fce76a21fc 1-22
+bower_components/paper-dropdown/paper-dropdown-transition.css
+  s_675a58f7888efc::t_8d12220b6043a8 1-15
+bower_components/paper-dropdown/paper-dropdown-transition.html
+  s_675a58f7888efc::t_ee6859ad045a80 1-180
+bower_components/paper-dropdown/paper-dropdown.html
+  s_675a58f7888efc::t_eb0dfde5c02cef 1-117
+bower_components/paper-elements/.bower.json
+  s_675a58f7888efc::t_c231757299960e 1-42
+bower_components/paper-elements/README.md
+  s_675a58f7888efc::t_ed6f4fcf2ac1cb 1-6
+bower_components/paper-elements/bower.json
+  s_675a58f7888efc::t_178a296a177321 1-32
+bower_components/paper-elements/demo.html
+  s_675a58f7888efc::t_808a2d245325ee 1-105
+bower_components/paper-elements/demos/core-toolbar.html
+  s_675a58f7888efc::t_bcb59fd37cf897 1-110
+bower_components/paper-elements/metadata.html
+  s_675a58f7888efc::t_0e9ed5b2038730 1-23
+bower_components/paper-elements/paper-elements.html
+  s_675a58f7888efc::t_6ab3741a968701 1-40
+bower_components/paper-fab/.bower.json
+  s_675a58f7888efc::t_c02bc63771f845 1-26
+bower_components/paper-fab/README.md
+  s_675a58f7888efc::t_3a6a8d0deb2fce 1-4
+bower_components/paper-fab/bower.json
+  s_675a58f7888efc::t_8413df3f3906f5 1-16
+bower_components/paper-fab/demo.html
+  s_675a58f7888efc::t_99b112590f6819 1-83
+bower_components/paper-fab/index.html
+  s_675a58f7888efc::t_d139f0baa753a1 1-22
+bower_components/paper-fab/metadata.html
+  s_675a58f7888efc::t_117ba77c708033 1-36
+bower_components/paper-fab/paper-fab.html
+  s_675a58f7888efc::t_9184d2be195b25 1-180
+bower_components/paper-icon-button/.bower.json
+  s_675a58f7888efc::t_c050a9dba7a3f9 1-25
+bower_components/paper-icon-button/README.md
+  s_675a58f7888efc::t_bc2af75d1be6b6 1-4
+bower_components/paper-icon-button/bower.json
+  s_675a58f7888efc::t_0df6af79a9f057 1-15
+bower_components/paper-icon-button/demo.html
+  s_675a58f7888efc::t_255e1ba80c2431 1-152
+bower_components/paper-icon-button/index.html
+  s_675a58f7888efc::t_9f9721e89340e9 1-22
+bower_components/paper-icon-button/metadata.html
+  s_675a58f7888efc::t_cec8ab0ae8a475 1-21
+bower_components/paper-icon-button/paper-icon-button.html
+  s_675a58f7888efc::t_1dc591c2ac7899 1-154
+bower_components/paper-input/.bower.json
+  s_675a58f7888efc::t_f27066ea683d73 1-25
+bower_components/paper-input/.gitignore
+  s_675a58f7888efc::t_51ffefdc27d341 1
+bower_components/paper-input/README.md
+  s_675a58f7888efc::t_145ef064fb8cc9 1-7
+bower_components/paper-input/bower.json
+  s_675a58f7888efc::t_c111c2e3af2cbe 1-15
+bower_components/paper-input/demo.html
+  s_675a58f7888efc::t_73a0845344f307 1-236
+bower_components/paper-input/index.html
+  s_675a58f7888efc::t_2789495356ffcb 1-22
+bower_components/paper-input/metadata.html
+  s_675a58f7888efc::t_5a23564d95dfeb 1-20
+bower_components/paper-input/paper-autogrow-textarea.html
+  s_675a58f7888efc::t_64169f9c6ef5c0 1-162
+bower_components/paper-input/paper-char-counter.html
+  s_675a58f7888efc::t_bf460d714c7c13 1-120
+bower_components/paper-input/paper-input-decorator.css
+  s_675a58f7888efc::t_e5217f75706857 1-132
+bower_components/paper-input/paper-input-decorator.html
+  s_675a58f7888efc::t_f373afcbafa9f5 1-551
+bower_components/paper-input/paper-input.html
+  s_675a58f7888efc::t_699a94286dd9af 1-145
+bower_components/paper-item/.bower.json
+  s_675a58f7888efc::t_6a302d009d6c05 1-25
+bower_components/paper-item/README.md
+  s_675a58f7888efc::t_4c0eb5f7c637fd 1-7
+bower_components/paper-item/bower.json
+  s_675a58f7888efc::t_4e9538f2685023 1-15
+bower_components/paper-item/demo.html
+  s_675a58f7888efc::t_f162f05321e33d 1-105
+bower_components/paper-item/index.html
+  s_675a58f7888efc::t_6cbfa9cfe5fafc 1-22
+bower_components/paper-item/metadata.html
+  s_675a58f7888efc::t_dd3254ad561d56 1-23
+bower_components/paper-item/paper-item.html
+  s_675a58f7888efc::t_996abb2d2e2ae0 1-146
+bower_components/paper-menu-button/.bower.json
+  s_675a58f7888efc::t_fc3511a6ee0421 1-27
+bower_components/paper-menu-button/README.md
+  s_675a58f7888efc::t_529b63b2e68ed5 1-4
+bower_components/paper-menu-button/bower.json
+  s_675a58f7888efc::t_278a94af673532 1-17
+bower_components/paper-menu-button/demo.html
+  s_675a58f7888efc::t_43d3698bd90807 1-211
+bower_components/paper-menu-button/index.html
+  s_675a58f7888efc::t_d8de7c5ef0246d 1-22
+bower_components/paper-menu-button/metadata.html
+  s_675a58f7888efc::t_f76ab9e01aedfb 1-21
+bower_components/paper-menu-button/paper-menu-button.css
+  s_675a58f7888efc::t_a484aef1fc421e 1-101
+bower_components/paper-menu-button/paper-menu-button.html
+  s_675a58f7888efc::t_10dd5dfebccb33 1-79
+bower_components/paper-progress/.bower.json
+  s_675a58f7888efc::t_0b52c7da31a20d 1-19
+bower_components/paper-progress/README.md
+  s_675a58f7888efc::t_ae8bb99eafebfc 1-4
+bower_components/paper-progress/bower.json
+  s_675a58f7888efc::t_c45b57babfe8eb 1-9
+bower_components/paper-progress/demo.html
+  s_675a58f7888efc::t_7f01ba5fe8683f 1-113
+bower_components/paper-progress/index.html
+  s_675a58f7888efc::t_91d92543d0f50d 1-22
+bower_components/paper-progress/metadata.html
+  s_675a58f7888efc::t_25859cf26db716 1-17
+bower_components/paper-progress/paper-progress.css
+  s_675a58f7888efc::t_611eee98fcc1db 1-68
+bower_components/paper-progress/paper-progress.html
+  s_675a58f7888efc::t_a59d01eb37b90d 1-124
+bower_components/paper-radio-button/.bower.json
+  s_675a58f7888efc::t_e7bfe089c25eb1 1-22
+bower_components/paper-radio-button/README.md
+  s_675a58f7888efc::t_22c885e55ced10 1-7
+bower_components/paper-radio-button/bower.json
+  s_675a58f7888efc::t_392f88bbf42e29 1-12
+bower_components/paper-radio-button/demo.html
+  s_675a58f7888efc::t_24078cc2f89e9e 1-84
+bower_components/paper-radio-button/index.html
+  s_675a58f7888efc::t_0cc19913ef8422 1-22
+bower_components/paper-radio-button/metadata.html
+  s_675a58f7888efc::t_8f208128cbe54f 1-17
+bower_components/paper-radio-button/paper-radio-button.css
+  s_675a58f7888efc::t_7b84a4c09a75a4 1-108
+bower_components/paper-radio-button/paper-radio-button.html
+  s_675a58f7888efc::t_ef94608c7ec8f1 1-166
+bower_components/paper-radio-group/.bower.json
+  s_675a58f7888efc::t_2fef487681e1fb 1-21
+bower_components/paper-radio-group/README.md
+  s_675a58f7888efc::t_ee9633c5b60062 1-7
+bower_components/paper-radio-group/bower.json
+  s_675a58f7888efc::t_fe75f2ccd9321c 1-11
+bower_components/paper-radio-group/demo.html
+  s_675a58f7888efc::t_7b2460ead5f7dd 1-82
+bower_components/paper-radio-group/index.html
+  s_675a58f7888efc::t_dc7544c3fb7631 1-22
+bower_components/paper-radio-group/metadata.html
+  s_675a58f7888efc::t_da3a60cf3ba1ad 1-22
+bower_components/paper-radio-group/paper-radio-group.html
+  s_675a58f7888efc::t_1e9e788e8651b6 1-119
+bower_components/paper-ripple/.bower.json
+  s_675a58f7888efc::t_6bbc22b757cc11 1-23
+bower_components/paper-ripple/README.md
+  s_675a58f7888efc::t_911a801f9407de 1-7
+bower_components/paper-ripple/bower.json
+  s_675a58f7888efc::t_50f6585aa33819 1-13
+bower_components/paper-ripple/demo.html
+  s_675a58f7888efc::t_c718dde9c63db9 1-414
+bower_components/paper-ripple/index.html
+  s_675a58f7888efc::t_df539b7cd7d1a7 1-22
+bower_components/paper-ripple/metadata.html
+  s_675a58f7888efc::t_8b296da23f0a28 1-20
+bower_components/paper-ripple/paper-ripple.html
+  s_675a58f7888efc::t_43112362a496fe 1-477
+bower_components/paper-shadow/.bower.json
+  s_675a58f7888efc::t_4404b759a8cef1 1-21
+bower_components/paper-shadow/README.md
+  s_675a58f7888efc::t_8d053f982f16e3 1-4
+bower_components/paper-shadow/bower.json
+  s_675a58f7888efc::t_f25d42cb66912b 1-11
+bower_components/paper-shadow/demo.html
+  s_675a58f7888efc::t_9a924b607b8502 1-134
+bower_components/paper-shadow/index.html
+  s_675a58f7888efc::t_77bb1aeefec957 1-22
+bower_components/paper-shadow/metadata.html
+  s_675a58f7888efc::t_b22b6b674bed88 1-17
+bower_components/paper-shadow/paper-shadow.css
+  s_675a58f7888efc::t_9056342634fff9 1-66
+bower_components/paper-shadow/paper-shadow.html
+  s_675a58f7888efc::t_7efeb52e433f02 1-86
+bower_components/paper-slider/.bower.json
+  s_675a58f7888efc::t_46524e36f5f817 1-21
+bower_components/paper-slider/README.md
+  s_675a58f7888efc::t_431348b0914386 1-4
+bower_components/paper-slider/bower.json
+  s_675a58f7888efc::t_35a3d0c306f471 1-11
+bower_components/paper-slider/demo.html
+  s_675a58f7888efc::t_d26e372373ee9e 1-145
+bower_components/paper-slider/index.html
+  s_675a58f7888efc::t_4404fb0e92175a 1-22
+bower_components/paper-slider/metadata.html
+  s_675a58f7888efc::t_8007deecb6d42b 1-20
+bower_components/paper-slider/paper-slider.css
+  s_675a58f7888efc::t_de587f9cb5cb07 1-239
+bower_components/paper-slider/paper-slider.html
+  s_675a58f7888efc::t_41bfd8d14d6963 1-375
+bower_components/paper-spinner/.bower.json
+  s_675a58f7888efc::t_562b5c78648e76 1-19
+bower_components/paper-spinner/README.md
+  s_675a58f7888efc::t_9845ae98dd148d 1-7
+bower_components/paper-spinner/bower.json
+  s_675a58f7888efc::t_82319c2a0a7eec 1-9
+bower_components/paper-spinner/demo.html
+  s_675a58f7888efc::t_fef017be743e9f 1-51
+bower_components/paper-spinner/index.html
+  s_675a58f7888efc::t_411c67541522b5 1-22
+bower_components/paper-spinner/paper-spinner.css
+  s_675a58f7888efc::t_4b049a80ae99d5 1-323
+bower_components/paper-spinner/paper-spinner.html
+  s_675a58f7888efc::t_8a77915622a09d 1-157
+bower_components/paper-tabs/.bower.json
+  s_675a58f7888efc::t_ce6fbf55912be3 1-25
+bower_components/paper-tabs/README.md
+  s_675a58f7888efc::t_f06bfcfb91d27b 1-4
+bower_components/paper-tabs/bower.json
+  s_675a58f7888efc::t_ead5678d86d1b7 1-15
+bower_components/paper-tabs/demo.html
+  s_675a58f7888efc::t_257056c72cb59d 1-242
+bower_components/paper-tabs/index.html
+  s_675a58f7888efc::t_7c12594cc70840 1-22
+bower_components/paper-tabs/metadata.html
+  s_675a58f7888efc::t_55fdff4f29ac0e 1-58
+bower_components/paper-tabs/paper-tab.css
+  s_675a58f7888efc::t_2ea15fee47ac36 1-59
+bower_components/paper-tabs/paper-tab.html
+  s_675a58f7888efc::t_3696159458a82f 1-82
+bower_components/paper-tabs/paper-tabs.css
+  s_675a58f7888efc::t_e81ce76ca5cd84 1-80
+bower_components/paper-tabs/paper-tabs.html
+  s_675a58f7888efc::t_25c778ef584f28 1-353
+bower_components/paper-toast/.bower.json
+  s_675a58f7888efc::t_cb638c35360784 1-21
+bower_components/paper-toast/README.md
+  s_675a58f7888efc::t_17c6d6a5a93753 1-4
+bower_components/paper-toast/bower.json
+  s_675a58f7888efc::t_a0a077b8a9f808 1-11
+bower_components/paper-toast/demo.html
+  s_675a58f7888efc::t_1678d04752abdb 1-63
+bower_components/paper-toast/index.html
+  s_675a58f7888efc::t_60f7da23ad5cd0 1-22
+bower_components/paper-toast/metadata.html
+  s_675a58f7888efc::t_a8304f0f7f3da1 1-20
+bower_components/paper-toast/paper-toast.css
+  s_675a58f7888efc::t_336a2a9abdb5f0 1-80
+bower_components/paper-toast/paper-toast.html
+  s_675a58f7888efc::t_2d647db185bae6 1-296
+bower_components/paper-toggle-button/.bower.json
+  s_675a58f7888efc::t_5426cb07620367 1-19
+bower_components/paper-toggle-button/README.md
+  s_675a58f7888efc::t_37184c999b0d77 1-7
+bower_components/paper-toggle-button/bower.json
+  s_675a58f7888efc::t_ecbeab148c6240 1-9
+bower_components/paper-toggle-button/demo.html
+  s_675a58f7888efc::t_2f0e2aa4340ff8 1-97
+bower_components/paper-toggle-button/index.html
+  s_675a58f7888efc::t_8ba7dba9043e52 1-22
+bower_components/paper-toggle-button/metadata.html
+  s_675a58f7888efc::t_98b49b9d3c942a 1-17
+bower_components/paper-toggle-button/paper-toggle-button.css
+  s_675a58f7888efc::t_0634df27ca7af9 1-95
+bower_components/paper-toggle-button/paper-toggle-button.html
+  s_675a58f7888efc::t_f2b0c62f2953f6 1-179
+bower_components/polymer-test-tools/.bower.json
+  s_675a58f7888efc::t_644191b40c948a 1-16
+bower_components/polymer-test-tools/README.md
+  s_675a58f7888efc::t_e771d9ad1be30d 1-4
+bower_components/polymer-test-tools/bower.json
+  s_675a58f7888efc::t_d6db65ef969a59 1-6
+bower_components/polymer-test-tools/chai/.bower.json
+  s_675a58f7888efc::t_0e7f20f2a61e43 1-37
+bower_components/polymer-test-tools/chai/CONTRIBUTING.md
+  s_675a58f7888efc::t_de8d882c88e98c 1-173
+bower_components/polymer-test-tools/chai/History.md
+  s_675a58f7888efc::t_0c8836734f8a33 1-895
+bower_components/polymer-test-tools/chai/README.md
+  s_675a58f7888efc::t_f42eaa7aeb917a 1-99
+bower_components/polymer-test-tools/chai/ReleaseNotes.md
+  s_675a58f7888efc::t_c9ac06c6a64ac5 1-482
+bower_components/polymer-test-tools/chai/bower.json
+  s_675a58f7888efc::t_36c74b8188f73d 1-27
+bower_components/polymer-test-tools/chai/chai.js
+  s_675a58f7888efc::t_a3e2cb43f3a29a 1-4782
+bower_components/polymer-test-tools/chai/component.json
+  s_675a58f7888efc::t_beea1183c507f5 1-49
+bower_components/polymer-test-tools/chai/karma.conf.js
+  s_675a58f7888efc::t_3014182c2f4431 1-38
+bower_components/polymer-test-tools/chai/karma.sauce.js
+  s_675a58f7888efc::t_f912106a0232cf 1-51
+bower_components/polymer-test-tools/chai/package.json
+  s_675a58f7888efc::t_22a634785cbfb8 1-42
+bower_components/polymer-test-tools/chai/sauce.browsers.js
+  s_675a58f7888efc::t_3eb86e2bf98f14 1-138
+bower_components/polymer-test-tools/ci-support.js
+  s_675a58f7888efc::t_4bf7aaa8c20f83 1-181
+bower_components/polymer-test-tools/htmltest.js
+  s_675a58f7888efc::t_121097b7fe8e85 1-93
+bower_components/polymer-test-tools/karma-common.conf.js
+  s_675a58f7888efc::t_e700a9e0b72c73 1-107
+bower_components/polymer-test-tools/mocha-htmltest.js
+  s_675a58f7888efc::t_e40cfbaa000a42 1-70
+bower_components/polymer-test-tools/mocha/.bower.json
+  s_675a58f7888efc::t_0983a2e11982e2 1-33
+bower_components/polymer-test-tools/mocha/History.md
+  s_675a58f7888efc::t_2a01e0c586ce1b 1-692
+bower_components/polymer-test-tools/mocha/LICENSE
+  s_675a58f7888efc::t_14ff276c7704ea 1-22
+bower_components/polymer-test-tools/mocha/Readme.md
+  s_675a58f7888efc::t_50f026690d10b1 1-172
+bower_components/polymer-test-tools/mocha/bower.json
+  s_675a58f7888efc::t_3b0c002fb91239 1-23
+bower_components/polymer-test-tools/mocha/media/logo.svg
+  s_675a58f7888efc::t_3a87cdc6ccebbe 1-8
+bower_components/polymer-test-tools/mocha/mocha.css
+  s_675a58f7888efc::t_6536f267c6b558 1-270
+bower_components/polymer-test-tools/mocha/mocha.js
+  s_675a58f7888efc::t_5e2f455e69dd34 1-5842
+bower_components/polymer-test-tools/tools.html
+  s_675a58f7888efc::t_f09db605c48b26 1-14
+bower_components/polymer/.bower.json
+  s_675a58f7888efc::t_1ad439db888657 1-32
+bower_components/polymer/README.md
+  s_675a58f7888efc::t_0893c95bc3d007 1-21
+bower_components/polymer/bower.json
+  s_675a58f7888efc::t_5efbf93e698135 1-23
+bower_components/polymer/docs/index.html
+  s_675a58f7888efc::t_d3f8c653e9013d 1-48
+bower_components/polymer/explainer/samples.html
+  s_675a58f7888efc::t_9e21f2253e43b3 1-50
+bower_components/polymer/layout.html
+  s_675a58f7888efc::t_55a2590632ea1a 1-286
+bower_components/polymer/polymer.html
+  s_675a58f7888efc::t_1f26ed489eec3b 1-12
+bower_components/polymer/polymer.js
+  s_675a58f7888efc::t_4e72cde168cff5 1-11856
+bower_components/polymer/polymer.min.js
+  s_675a58f7888efc::t_165425f5e45677 1-14
+bower_components/polymer/src/lib/annotations/annotations.html
+  s_675a58f7888efc::t_4b586652cffbc7 1-331
+bower_components/polymer/src/lib/annotations/demo/app-chrome.html
+  s_675a58f7888efc::t_63da9edd9498d9 1-60
+bower_components/polymer/src/lib/array-observe.html
+  s_675a58f7888efc::t_e967ae656ff2c7 1-118
+bower_components/polymer/src/lib/array-splice.html
+  s_675a58f7888efc::t_9c42155b5fb299 1-262
+bower_components/polymer/src/lib/async.html
+  s_675a58f7888efc::t_fb2c822a1d48ad 1-68
+bower_components/polymer/src/lib/base.html
+  s_675a58f7888efc::t_d0e5bacf882024 1-92
+bower_components/polymer/src/lib/bind/accessors.html
+  s_675a58f7888efc::t_cf29ff86509023 1-229
+bower_components/polymer/src/lib/bind/demo/app-chrome.html
+  s_675a58f7888efc::t_fb870ea7e6500a 1-28
+bower_components/polymer/src/lib/bind/demo/app.html
+  s_675a58f7888efc::t_6dd1d138444a62 1-29
+bower_components/polymer/src/lib/bind/demo/src/annotations-bind-demo.html
+  s_675a58f7888efc::t_c3cccaf74a8ee9 1-76
+bower_components/polymer/src/lib/bind/demo/src/bind-demo.html
+  s_675a58f7888efc::t_6c1f3eb33ae481 1-83
+bower_components/polymer/src/lib/bind/effects.html
+  s_675a58f7888efc::t_1302f86662109d 1-105
+bower_components/polymer/src/lib/case-map.html
+  s_675a58f7888efc::t_e54335deb27e4a 1-46
+bower_components/polymer/src/lib/collection.html
+  s_675a58f7888efc::t_b114386ec31f9c 1-179
+bower_components/polymer/src/lib/css-parse.html
+  s_675a58f7888efc::t_f22b1afd9b37e8 1-140
+bower_components/polymer/src/lib/debounce.html
+  s_675a58f7888efc::t_2b10fd22e569a5 1-69
+bower_components/polymer/src/lib/dom-api.html
+  s_675a58f7888efc::t_cff6b3aa1a90d5 1-471
+bower_components/polymer/src/lib/dom-module.html
+  s_675a58f7888efc::t_3928fd341534f0 1-68
+bower_components/polymer/src/lib/event-api.html
+  s_675a58f7888efc::t_aa7767a31f533e 1-92
+bower_components/polymer/src/lib/expr/focus.html
+  s_675a58f7888efc::t_4552f4085c4c74 1-22
+bower_components/polymer/src/lib/expr/gestures.html
+  s_675a58f7888efc::t_cf85b8ac6b08ec 1
+bower_components/polymer/src/lib/expr/log.html
+  s_675a58f7888efc::t_b67c13ff7c008f 1-21
+bower_components/polymer/src/lib/expr/sinspect.html
+  s_675a58f7888efc::t_3398eed28c2607 1-235
+bower_components/polymer/src/lib/expr/style-auditor.html
+  s_675a58f7888efc::t_86cfef052874ad 1-123
+bower_components/polymer/src/lib/expr/style-protector.html
+  s_675a58f7888efc::t_ed8fc738e19888 1-52
+bower_components/polymer/src/lib/gestures.html
+  s_675a58f7888efc::t_cf7e29b334e5af 1-284
+bower_components/polymer/src/lib/lang.html
+  s_675a58f7888efc::t_18636a7a1cffa0 1-21
+bower_components/polymer/src/lib/module.html
+  s_675a58f7888efc::t_dce5eed54f30e6 1-56
+bower_components/polymer/src/lib/polymer-bootstrap.html
+  s_675a58f7888efc::t_0d23744b535017 1-78
+bower_components/polymer/src/lib/resolve-url.html
+  s_675a58f7888efc::t_eb703f1f5db9de 1-82
+bower_components/polymer/src/lib/settings.html
+  s_675a58f7888efc::t_216a61ba1a0b11 1-52
+bower_components/polymer/src/lib/style-defaults.html
+  s_675a58f7888efc::t_100251f58caa62 1-32
+bower_components/polymer/src/lib/style-transformer.html
+  s_675a58f7888efc::t_ce1191c7fdb60a 1-213
+bower_components/polymer/src/lib/style-util.html
+  s_675a58f7888efc::t_ea025d56055d2e 1-77
+bower_components/polymer/src/lib/template/templatizer.html
+  s_675a58f7888efc::t_c1194481f414a4 1-253
+bower_components/polymer/src/lib/template/x-array-selector.html
+  s_675a58f7888efc::t_4a3a76632709d3 1-178
+bower_components/polymer/src/lib/template/x-autobind.html
+  s_675a58f7888efc::t_a4266290a216aa 1-82
+bower_components/polymer/src/lib/template/x-if.html
+  s_675a58f7888efc::t_3ad5c6c21375a7 1-139
+bower_components/polymer/src/lib/template/x-repeat.html
+  s_675a58f7888efc::t_3e2933839a744d 1-546
+bower_components/polymer/src/lib/template/x-template.html
+  s_675a58f7888efc::t_74f3573d52a8cf 1-39
+bower_components/polymer/src/lib/x-style.html
+  s_675a58f7888efc::t_d3fcbdac80b578 1-115
+bower_components/polymer/src/micro/attributes.html
+  s_675a58f7888efc::t_41c733fb245ed6 1-180
+bower_components/polymer/src/micro/behaviors.html
+  s_675a58f7888efc::t_8d1e279866ba15 1-114
+bower_components/polymer/src/micro/constructor.html
+  s_675a58f7888efc::t_bff27c6e0506c8 1-70
+bower_components/polymer/src/micro/debouncer.html
+  s_675a58f7888efc::t_4a43ac0a546461 1-57
+bower_components/polymer/src/micro/extends.html
+  s_675a58f7888efc::t_edb1ad917e4c2d 1-79
+bower_components/polymer/src/micro/mixins.html
+  s_675a58f7888efc::t_6909ff072c74ce 1-40
+bower_components/polymer/src/micro/properties.html
+  s_675a58f7888efc::t_07c73844514b77 1-102
+bower_components/polymer/src/micro/tag.html
+  s_675a58f7888efc::t_e0f3f35fbf7679 1-28
+bower_components/polymer/src/mini/ready.html
+  s_675a58f7888efc::t_fc52edbaa258dc 1-152
+bower_components/polymer/src/mini/shadow.html
+  s_675a58f7888efc::t_5023d80aecdd07 1-41
+bower_components/polymer/src/mini/shady.html
+  s_675a58f7888efc::t_8650371d9c73d0 1-376
+bower_components/polymer/src/mini/template.html
+  s_675a58f7888efc::t_31f5fa61e525e5 1-56
+bower_components/polymer/src/polymer-lib.html
+  s_675a58f7888efc::t_d68fc7974f5c3b 1-15
+bower_components/polymer/src/standard/annotations.html
+  s_675a58f7888efc::t_9437fde43e7b0a 1-198
+bower_components/polymer/src/standard/configure.html
+  s_675a58f7888efc::t_a6ae95092f89fb 1-184
+bower_components/polymer/src/standard/effects.html
+  s_675a58f7888efc::t_ce8dc8b161c040 1-211
+bower_components/polymer/src/standard/events.html
+  s_675a58f7888efc::t_028b88e99520c4 1-97
+bower_components/polymer/src/standard/notify-path.html
+  s_675a58f7888efc::t_b577742fe2a22b 1-251
+bower_components/polymer/src/standard/resolveUrl.html
+  s_675a58f7888efc::t_96ac4da7edd5fa 1-27
+bower_components/polymer/src/standard/styling.html
+  s_675a58f7888efc::t_093884b5303575 1-195
+bower_components/polymer/src/standard/utils.html
+  s_675a58f7888efc::t_7adb4cbe39b851 1-137
+bower_components/polymer/src/standard/x-styling.html
+  s_675a58f7888efc::t_e8e942e592aedd 1-364
+bower_components/prettify-element/.bower.json
+  s_675a58f7888efc::t_79ab1c587f9a8f 1-19
+bower_components/prettify-element/README.md
+  s_675a58f7888efc::t_28dc8d47919569 1-14
+bower_components/prettify-element/bower.json
+  s_675a58f7888efc::t_71529b02183801 1-9
+bower_components/prettify-element/demo.html
+  s_675a58f7888efc::t_a33be5333b6d04 1-85
+bower_components/prettify-element/index.html
+  s_675a58f7888efc::t_0a9d5c50166ae7 1-23
+bower_components/prettify-element/prettify-element.html
+  s_675a58f7888efc::t_37941e6f264c53 1-120
+bower_components/prettify-element/prettify-import.html
+  s_675a58f7888efc::t_9e784d12765fab 1-10
+bower_components/q/.bower.json
+  s_675a58f7888efc::t_da9e9d9a212510 1-14
+bower_components/q/.coverignore
+  s_675a58f7888efc::t_ae6674a87b6d5e 1
+bower_components/q/.gitignore
+  s_675a58f7888efc::t_9291ca7cc57ef1 1-10
+bower_components/q/.jshintrc
+  s_675a58f7888efc::t_a4bfde2870c30a 1-26
+bower_components/q/.mailmap
+  s_675a58f7888efc::t_06c2715b3f8ba7 1-2
+bower_components/q/.npmignore
+  s_675a58f7888efc::t_5b729a8c1d2525 1-23
+bower_components/q/.travis.yml
+  s_675a58f7888efc::t_efba97b01ea7e6 1-7
+bower_components/q/CHANGES.md
+  s_675a58f7888efc::t_03a9d5f05898c7 1-735
+bower_components/q/CONTRIBUTING.md
+  s_675a58f7888efc::t_c2ed398844ad96 1-40
+bower_components/q/Gruntfile.js
+  s_675a58f7888efc::t_2d6c2c0b659a4b 1-16
+bower_components/q/LICENSE
+  s_675a58f7888efc::t_13bd41a6d04efc 1-18
+bower_components/q/README.md
+  s_675a58f7888efc::t_75586e3637a672 1-820
+bower_components/q/VERSIONS.md
+  s_675a58f7888efc::t_5b366658c0eb29 1-18
+bower_components/q/benchmark/compare-with-callbacks.js
+  s_675a58f7888efc::t_53e551072153f5 1-71
+bower_components/q/benchmark/scenarios.js
+  s_675a58f7888efc::t_c05f115098e88b 1-36
+bower_components/q/design/README.js
+  s_675a58f7888efc::t_db88f9fcbe6b45 1-1026
+bower_components/q/design/q0.js
+  s_675a58f7888efc::t_6f5aa105e52209 1-22
+bower_components/q/design/q1.js
+  s_675a58f7888efc::t_54443f180e8539 1-26
+bower_components/q/design/q2.js
+  s_675a58f7888efc::t_c8492fbe52be38 1-33
+bower_components/q/design/q3.js
+  s_675a58f7888efc::t_3b0e554f797286 1-30
+bower_components/q/design/q4.js
+  s_675a58f7888efc::t_c1b4969906e642 1-48
+bower_components/q/design/q5.js
+  s_675a58f7888efc::t_ff79629c35f75f 1-56
+bower_components/q/design/q6.js
+  s_675a58f7888efc::t_c3f1ebe9d335a4 1-64
+bower_components/q/design/q7.js
+  s_675a58f7888efc::t_cdbf38794b309e 1-126
+bower_components/q/examples/all.js
+  s_675a58f7888efc::t_c8ef37a331cd70 1-21
+bower_components/q/examples/async-generators/0.html
+  s_675a58f7888efc::t_256ee3e0b93097 1-36
+bower_components/q/examples/async-generators/1-return.js
+  s_675a58f7888efc::t_0e641f4c73c93a 1-19
+bower_components/q/examples/async-generators/2-error-propagation.js
+  s_675a58f7888efc::t_e4b95bd2b65fde 1-21
+bower_components/q/examples/async-generators/3-spawn.js
+  s_675a58f7888efc::t_8a3572f862678d 1-21
+bower_components/q/examples/async-generators/4-flow-control.js
+  s_675a58f7888efc::t_7a42c5a726f69b 1-42
+bower_components/q/examples/async-generators/README.md
+  s_675a58f7888efc::t_497a86a5dd4744 1-66
+bower_components/q/package.json
+  s_675a58f7888efc::t_ee1518e53529f3 1-74
+bower_components/q/q.js
+  s_675a58f7888efc::t_2a492bc47e23fa 1-1904
+bower_components/q/queue.js
+  s_675a58f7888efc::t_90e94f7dc0bb72 1-35
+bower_components/q/ref_send.md
+  s_675a58f7888efc::t_8ac0c39ed491e1 1-26
+bower_components/q/spec/aplus-adapter.js
+  s_675a58f7888efc::t_ae1d4bb0369316 1-15
+bower_components/q/spec/lib/jasmine-1.2.0/MIT.LICENSE
+  s_675a58f7888efc::t_9198fa2dcbd7c1 1-20
+bower_components/q/spec/lib/jasmine-1.2.0/jasmine-html.js
+  s_675a58f7888efc::t_f6ef4ebac7e61b 1-616
+bower_components/q/spec/lib/jasmine-1.2.0/jasmine.css
+  s_675a58f7888efc::t_4983337bc3d066 1-81
+bower_components/q/spec/lib/jasmine-1.2.0/jasmine.js
+  s_675a58f7888efc::t_de75b34397a7af 1-2529
+bower_components/q/spec/lib/jasmine-promise.js
+  s_675a58f7888efc::t_1fff49353ba52c 1-91
+bower_components/q/spec/q-spec.html
+  s_675a58f7888efc::t_e2b715b9cc2f1e 1-52
+bower_components/q/spec/q-spec.js
+  s_675a58f7888efc::t_dd5971b5dae290 1-2490
+bower_components/q/spec/queue-spec.js
+  s_675a58f7888efc::t_0b44a348bb4442 1-180
+bower_components/sampler-scaffold/.bower.json
+  s_675a58f7888efc::t_5c0891c0fac242 1-23
+bower_components/sampler-scaffold/README.md
+  s_675a58f7888efc::t_3a1aab48f9c0c5 1-4
+bower_components/sampler-scaffold/bower.json
+  s_675a58f7888efc::t_3395bd3372d5eb 1-13
+bower_components/sampler-scaffold/demo.html
+  s_675a58f7888efc::t_ddc91402470971 1-54
+bower_components/sampler-scaffold/demos/checkbox.html
+  s_675a58f7888efc::t_448d933c56e7cb 1-20
+bower_components/sampler-scaffold/demos/color.html
+  s_675a58f7888efc::t_b82c1e4c71bf76 1-20
+bower_components/sampler-scaffold/demos/radio.html
+  s_675a58f7888efc::t_fc89bff0b25155 1-20
+bower_components/sampler-scaffold/demos/range.html
+  s_675a58f7888efc::t_4fd3cc863cb824 1-20
+bower_components/sampler-scaffold/demos/string.html
+  s_675a58f7888efc::t_f109eea3b5970c 1-20
+bower_components/sampler-scaffold/index.html
+  s_675a58f7888efc::t_a2b987f73140ef 1-22
+bower_components/sampler-scaffold/sampler-scaffold.css
+  s_675a58f7888efc::t_fa975888b502bf 1-158
+bower_components/sampler-scaffold/sampler-scaffold.html
+  s_675a58f7888efc::t_7a2c5c4dbf526a 1-224
+bower_components/twitter-button/.bower.json
+  s_675a58f7888efc::t_7fdfbb1b4e8e38 1-29
+bower_components/twitter-button/Gruntfile.js
+  s_675a58f7888efc::t_0b8f1cb6f8f2ba 1-42
+bower_components/twitter-button/README.md
+  s_675a58f7888efc::t_98592711a52e64 1-101
+bower_components/twitter-button/bower.json
+  s_675a58f7888efc::t_a3be5e20c728de 1-19
+bower_components/twitter-button/dist/twitter-button.html
+  s_675a58f7888efc::t_82e1b7636e5dbc 1-64
+bower_components/twitter-button/index.html
+  s_675a58f7888efc::t_3a3ee7b292078c 1-30
+bower_components/twitter-button/package.json
+  s_675a58f7888efc::t_3ebb9f02100030 1-10
+bower_components/twitter-button/src/twitter-button.html
+  s_675a58f7888efc::t_ba789b5c44d987 1-64
+bower_components/web-animations-js/.bower.json
+  s_675a58f7888efc::t_35d87391e923bb 1-14
+bower_components/web-animations-js/.travis-setup.sh
+  s_675a58f7888efc::t_438c031b3a3a5b 1-86
+bower_components/web-animations-js/.travis.yml
+  s_675a58f7888efc::t_240b06fc3c3383 1-11
+bower_components/web-animations-js/COPYING
+  s_675a58f7888efc::t_63351040b0dc5b 1-202
+bower_components/web-animations-js/Gruntfile.js
+  s_675a58f7888efc::t_1ad55bb54db278 1-279
+bower_components/web-animations-js/History.md
+  s_675a58f7888efc::t_1b2d52bfadb122 1-90
+bower_components/web-animations-js/README.md
+  s_675a58f7888efc::t_1edb8cda2872ae 1-161
+bower_components/web-animations-js/node_modules/chai/chai.js
+  s_675a58f7888efc::t_9f73c99fd3a5a7 1-4800
+bower_components/web-animations-js/node_modules/mocha/LICENSE
+  s_675a58f7888efc::t_06dfb7f6da9239 1-22
+bower_components/web-animations-js/node_modules/mocha/mocha.css
+  s_675a58f7888efc::t_ec14dccc23b630 1-270
+bower_components/web-animations-js/node_modules/mocha/mocha.js
+  s_675a58f7888efc::t_78bbad87abd879 1-5983
+bower_components/web-animations-js/package.json
+  s_675a58f7888efc::t_a4059cfb48dc64 1-33
+bower_components/web-animations-js/src/animation-constructor.js
+  s_675a58f7888efc::t_9855f7feffe9df 1-148
+bower_components/web-animations-js/src/animation-node.js
+  s_675a58f7888efc::t_425f5f816de386 1-31
+bower_components/web-animations-js/src/animation.js
+  s_675a58f7888efc::t_e8bc3b4c0e18c0 1-65
+bower_components/web-animations-js/src/apply-preserving-inline-style.js
+  s_675a58f7888efc::t_e63e90f705fbeb 1-191
+bower_components/web-animations-js/src/apply.js
+  s_675a58f7888efc::t_1163bf26b48b1f 1-25
+bower_components/web-animations-js/src/box-handler.js
+  s_675a58f7888efc::t_4c852b88f2e45c 1-57
+bower_components/web-animations-js/src/color-handler.js
+  s_675a58f7888efc::t_762bece9570545 1-62
+bower_components/web-animations-js/src/deprecation.js
+  s_675a58f7888efc::t_6eb3acf44058ec 1-42
+bower_components/web-animations-js/src/dev.js
+  s_675a58f7888efc::t_b15eba62c9872a 1-16
+bower_components/web-animations-js/src/dimension-handler.js
+  s_675a58f7888efc::t_8c91cd91ec6ecf 1-167
+bower_components/web-animations-js/src/effect-callback.js
+  s_675a58f7888efc::t_75b40dbb0f54c9 1-87
+bower_components/web-animations-js/src/effect.js
+  s_675a58f7888efc::t_257866f84a653b 1-110
+bower_components/web-animations-js/src/element-animatable.js
+  s_675a58f7888efc::t_9141b8b534c7ea 1-19
+bower_components/web-animations-js/src/font-weight-handler.js
+  s_675a58f7888efc::t_f0169d08fb494c 1-42
+bower_components/web-animations-js/src/group-constructors.js
+  s_675a58f7888efc::t_9ad37587bf7850 1-82
+bower_components/web-animations-js/src/handler-utils.js
+  s_675a58f7888efc::t_efffc0b466a7d6 1-177
+bower_components/web-animations-js/src/interpolation.js
+  s_675a58f7888efc::t_3a58951c734cc5 1-49
+bower_components/web-animations-js/src/matrix-decomposition.js
+  s_675a58f7888efc::t_8614cea9f90952 1-452
+bower_components/web-animations-js/src/matrix-interpolation.js
+  s_675a58f7888efc::t_e986f71067a40c 1-130
+bower_components/web-animations-js/src/normalize-keyframes.js
+  s_675a58f7888efc::t_08d58ec69af5c4 1-259
+bower_components/web-animations-js/src/number-handler.js
+  s_675a58f7888efc::t_1ff6734bac166d 1-72
+bower_components/web-animations-js/src/player.js
+  s_675a58f7888efc::t_9d647182c791de 1-202
+bower_components/web-animations-js/src/position-handler.js
+  s_675a58f7888efc::t_a3060e68cacf69 1-117
+bower_components/web-animations-js/src/property-interpolation.js
+  s_675a58f7888efc::t_544469a10ef8da 1-62
+bower_components/web-animations-js/src/property-names.js
+  s_675a58f7888efc::t_5c4f4d22d2bda7 1-35
+bower_components/web-animations-js/src/scope.js
+  s_675a58f7888efc::t_7177be3ea8650f 1-20
+bower_components/web-animations-js/src/shadow-handler.js
+  s_675a58f7888efc::t_334e25acd19c04 1-108
+bower_components/web-animations-js/src/shape-handler.js
+  s_675a58f7888efc::t_b0f5a480b8f6fd 1-85
+bower_components/web-animations-js/src/tick.js
+  s_675a58f7888efc::t_185b18f42df3ca 1-149
+bower_components/web-animations-js/src/timeline.js
+  s_675a58f7888efc::t_88c4ee02b566e0 1-77
+bower_components/web-animations-js/src/timing-utilities.js
+  s_675a58f7888efc::t_904ba033168f2c 1-242
+bower_components/web-animations-js/src/transform-handler.js
+  s_675a58f7888efc::t_8f8673248997c7 1-262
+bower_components/web-animations-js/src/visibility-handler.js
+  s_675a58f7888efc::t_db2e053c82ad3d 1-29
+bower_components/web-animations-js/src/web-animations-next-player.js
+  s_675a58f7888efc::t_ce774a27cf1b8a 1-168
+bower_components/web-animations-js/target-config.js
+  s_675a58f7888efc::t_8684053d3ec2d4 1-124
+bower_components/web-animations-js/target-loader.js
+  s_675a58f7888efc::t_59b42d05a5e1c3 1-13
+bower_components/web-animations-js/templates/boilerplate
+  s_675a58f7888efc::t_9be30c1be8d1c1 1-13
+bower_components/web-animations-js/templates/runner.html
+  s_675a58f7888efc::t_8be5b320fd7f29 1-26
+bower_components/web-animations-js/templates/web-animations.html
+  s_675a58f7888efc::t_592aad72ac0151 1-18
+bower_components/web-animations-js/templates/web-animations.js
+  s_675a58f7888efc::t_f2eeb148b85268 1-21
+bower_components/web-animations-js/web-animations-next-lite.dev.html
+  s_675a58f7888efc::t_0aa9451c6701fe 1-44
+bower_components/web-animations-js/web-animations-next-lite.dev.js
+  s_675a58f7888efc::t_9bdacd10163a69 1-21
+bower_components/web-animations-js/web-animations-next-lite.min.js
+  s_675a58f7888efc::t_487097e3c8cc5f 1-17
+bower_components/web-animations-js/web-animations-next-lite.min.js.map
+  s_675a58f7888efc::t_85ef418342bdb6 1
+bower_components/web-animations-js/web-animations-next.dev.html
+  s_675a58f7888efc::t_f378a949d76d6d 1-49
+bower_components/web-animations-js/web-animations-next.dev.js
+  s_675a58f7888efc::t_8bb91cfac1d1eb 1-21
+bower_components/web-animations-js/web-animations-next.min.js
+  s_675a58f7888efc::t_0a2f6be9f88407 1-17
+bower_components/web-animations-js/web-animations-next.min.js.map
+  s_675a58f7888efc::t_6f9d01bb1d6a3e 1
+bower_components/web-animations-js/web-animations.dev.html
+  s_675a58f7888efc::t_607a3d763a3eaa 1-44
+bower_components/web-animations-js/web-animations.dev.js
+  s_675a58f7888efc::t_984bbf27a25226 1-21
+bower_components/web-animations-js/web-animations.html
+  s_675a58f7888efc::t_d27b20e7ced496 1-50
+bower_components/web-animations-js/web-animations.min.js
+  s_675a58f7888efc::t_5bfa4fc84bd772 1-17
+bower_components/web-animations-js/web-animations.min.js.map
+  s_675a58f7888efc::t_41e923575acdca 1
+bower_components/web-component-tester/.bower.json
+  s_675a58f7888efc::t_0b0e9b98cd6b3e 1-39
+bower_components/web-component-tester/bower.json
+  s_675a58f7888efc::t_ad6bf9f0b275bb 1-28
+bower_components/web-component-tester/browser.js
+  s_675a58f7888efc::t_510a368f818803 1-7911
+bower_components/web-component-tester/environment.js
+  s_675a58f7888efc::t_70f2b95145e816 1-21755
+bower_components/webcomponentsjs/.bower.json
+  s_675a58f7888efc::t_206b2faee32dc0 1-23
+bower_components/webcomponentsjs/CustomElements.js
+  s_675a58f7888efc::t_2fc9699c9b44c2 1-634
+bower_components/webcomponentsjs/CustomElements.min.js
+  s_675a58f7888efc::t_99b0214b1f0d52 1-11
+bower_components/webcomponentsjs/HTMLImports.js
+  s_675a58f7888efc::t_220f54358cc293 1-764
+bower_components/webcomponentsjs/HTMLImports.min.js
+  s_675a58f7888efc::t_63c03dcb107009 1-11
+bower_components/webcomponentsjs/README.md
+  s_675a58f7888efc::t_83989dd631a1d9 1-73
+bower_components/webcomponentsjs/ShadowDOM.js
+  s_675a58f7888efc::t_d3dea85e4e75a7 1-4277
+bower_components/webcomponentsjs/ShadowDOM.min.js
+  s_675a58f7888efc::t_c3407d53b24a15 1-13
+bower_components/webcomponentsjs/bower.json
+  s_675a58f7888efc::t_25c9021a4df34a 1-14
+bower_components/webcomponentsjs/build.log
+  s_675a58f7888efc::t_87151a7a36dad6 1-31
+bower_components/webcomponentsjs/package.json
+  s_675a58f7888efc::t_8575d39cbd01e8 1-31
+bower_components/webcomponentsjs/webcomponents-lite.js
+  s_675a58f7888efc::t_fc7e1d430ff98e 1-1728
+bower_components/webcomponentsjs/webcomponents-lite.min.js
+  s_675a58f7888efc::t_430d3217159959 1-11
+bower_components/webcomponentsjs/webcomponents.js
+  s_675a58f7888efc::t_84a6ec064fc5ad 1-6114
+bower_components/webcomponentsjs/webcomponents.min.js
+  s_675a58f7888efc::t_66e7e90ba76886 1-14
+elements/elements.html
+  s_675a58f7888efc::t_03228d51d92614 1-20
+elements/lang-selector/lang-selector.css
+  s_675a58f7888efc::t_75700491be90a8 1-9
+elements/lang-selector/lang-selector.html
+  s_675a58f7888efc::t_28225caf4b0a29 1-37
+elements/terra-lobby-item/terra-lobby-item.css
+  s_675a58f7888efc::t_fd7122ecd0f28b 1-136
+elements/terra-lobby-item/terra-lobby-item.html
+  s_675a58f7888efc::t_a048b2125128a1 1-43
+elements/terra-lobby/metadata.html
+  s_675a58f7888efc::t_ed8f9486b5bf6a 1-51
+elements/terra-lobby/terra-lobby.css
+  s_675a58f7888efc::t_0ff85517d846ed 1-9
+elements/terra-lobby/terra-lobby.html
+  s_675a58f7888efc::t_c91092fccc90d1 1-180
+i18n/cz.html
+  s_675a58f7888efc::t_7adf5a1c64d015 1-20
+i18n/de.html
+  s_675a58f7888efc::t_b990306b60f3a9 1-20
+i18n/en.html
+  s_675a58f7888efc::t_2bd74bbc69bfa9 1-51
+i18n/import.html
+  s_675a58f7888efc::t_d60e306f0e8604 1-12
+i18n/pl.html
+  s_675a58f7888efc::t_123f2a811e3256 1-30
+images/flags/cz.svg
+  s_675a58f7888efc::t_11ec680df36574 1-22
+images/flags/de.svg
+  s_675a58f7888efc::t_05e5300ba26f2d 1-37
+images/flags/en.svg
+  s_675a58f7888efc::t_aab9485890ff1a 1-52
+images/flags/pl.svg
+  s_675a58f7888efc::t_cc5c48e481245b 1-16
+manifest.json
+  s_675a58f7888efc::t_03dd44473d21b5 1-38
+robots.txt
+  s_675a58f7888efc::t_4d9e64a4250a42 1-4
+scripts/app.js
+  s_675a58f7888efc::t_c9cb53db73b95a 1-48
+styles/main.css
+  s_675a58f7888efc::t_685a889a9fa8f5 1-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "639759ec8fa4db9a8dffa7a333b6bd95929e1ea1",
+  "prompts": {},
+  "sessions": {
+    "s_675a58f7888efc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0bf991cb-eb41-4127-b1ea-121e87b45c2a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Gabriel Lasso <12103372+GabrielLasso@users.noreply.github.com>"
+    }
+  }
+}
