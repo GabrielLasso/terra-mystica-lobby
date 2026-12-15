@@ -1,0 +1,136 @@
+:host {
+  display: block;
+  padding: 1em;
+  margin: 0.5em;
+  min-width: 200px;
+  min-height: 200px;
+  position: relative;
+  font-size: 1.1em;
+  font-family: "Josefin Sans", sans-serif;
+  perspective: 600px;
+}
+@media screen and (max-width: 760px) {
+  :host {
+    min-height: 100px;
+  }
+}
+
+.icon {
+  width: 140px;
+  margin-bottom: 7px;
+}
+@media screen and (max-width: 760px) {
+  .icon {
+    width: 70px;
+  }
+}
+
+.item {
+  opacity: 0;
+  transform: rotateY(90deg) scale(0.5);
+}
+.item.show {
+  opacity: 1;
+  transform: none;
+}
+
+.item-0 {
+  transition: transform 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 0ms, opacity 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 0ms, background-color 0.4s ease-in;
+}
+
+.item-1 {
+  transition: transform 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 200ms, opacity 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 200ms, background-color 0.4s ease-in;
+}
+
+.item-2 {
+  transition: transform 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 400ms, opacity 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 400ms, background-color 0.4s ease-in;
+}
+
+.item-3 {
+  transition: transform 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 600ms, opacity 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 600ms, background-color 0.4s ease-in;
+}
+
+.item-4 {
+  transition: transform 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 800ms, opacity 0.5s cubic-bezier(0.36, -0.64, 0.34, 1.76) 800ms, background-color 0.4s ease-in;
+}
+
+.terrain-red {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  background-color: #D66A3D;
+  color: #333;
+}
+
+.terrain-blue {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  background-color: #53A9BA;
+  color: #333;
+}
+
+.terrain-green {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  background-color: #8FB368;
+  color: #333;
+}
+
+.terrain-brown {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  background-color: #85643F;
+  color: #DEDEDE;
+}
+
+.terrain-black {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  background-color: #353530;
+  color: #DEDEDE;
+}
+
+.terrain-yellow {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  background-color: #D2AD3E;
+  color: #333;
+}
+
+.terrain-grey {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  background-color: #787C74;
+  color: #DEDEDE;
+}
+
+.terrain-orange {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  background-color: #F9B02C;
+  color: #333;
+}
+
+paper-shadow {
+  position: relative;
+}
+
+.hidden {
+  background-color: #DEDEDE;
+}
+
+.faction {
+  width: 100%;
+  transform-style: preserve-3d;
+  opacity: 1;
+  transform: none;
+  transition: transform 0.3s ease-out, opacity 0.3s ease-in 0.1s;
+}
+
+.touch-cursor {
+  position: absolute;
+  color: #333333;
+  text-align: center;
+  opacity: 0;
+  text-transform: uppercase;
+}
+
+.hidden > .faction {
+  transform: rotateY(-180deg);
+  opacity: 0;
+}
+
+.hidden > .touch-cursor {
+  opacity: 1;
+}

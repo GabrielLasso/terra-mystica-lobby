@@ -1,0 +1,14 @@
+{
+  "name": "marked",
+  "homepage": "https://github.com/chjj/marked",
+  "version": "18.4.2",
+  "_release": "18.4.2",
+  "_resolution": {
+    "type": "version",
+    "tag": "v18.4.2",
+    "commit": "26199fe769c96a33b4c0fc4c9a490b87a7c20220"
+  },
+  "_source": "https://github.com/chjj/marked.git",
+  "_target": "*",
+  "_originalSource": "marked"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "google-analytics",
+  "version": "0.0.9",
+  "homepage": "https://github.com/cesarwbr/google-analytics-element",
+  "authors": [
+    "Cesar William <cesarwbr@gmail.com>"
+  ],
+  "description": "Web Component wrapper for Google Analytics code using Polymer",
+  "main": "src/google-analytics.html",
+  "keywords": [
+    "polymer",
+    "google",
+    "analytics",
+    "google",
+    "analytics",
+    "google-analytics",
+    "web-components"
+  ],
+  "license": "MIT",
+  "ignore": [
+    "**/.*",
+    "node_modules",
+    "bower_components"
+  ],
+  "dependencies": {
+    "polymer": "Polymer/polymer#master"
+  },
+  "_release": "0.0.9",
+  "_resolution": {
+    "type": "version",
+    "tag": "v0.0.9",
+    "commit": "f0b19c30fc6abe8ec0ea42b0b76a13cba80a60ce"
+  },
+  "_source": "https://github.com/cesarwbr/google-analytics-element.git",
+  "_target": "~0.0.6",
+  "_originalSource": "google-analytics"
+}
