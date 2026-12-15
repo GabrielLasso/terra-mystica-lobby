@@ -1,0 +1,25 @@
+i18n/en.html
+  s_675a58f7888efc::t_0ea056e133a2f7 6-10
+i18n/pt.html
+  s_675a58f7888efc::t_6c3d7c9703183b 6-10
+index.html
+  s_675a58f7888efc::t_b54bf872a501b7 65,70,75
+scripts/app.js
+  s_675a58f7888efc::t_e2bac57863208f 7-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c293236900f9f03fd30758c97a407fd00493e465",
+  "prompts": {},
+  "sessions": {
+    "s_675a58f7888efc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0bf991cb-eb41-4127-b1ea-121e87b45c2a",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "Gabriel Lasso <12103372+GabrielLasso@users.noreply.github.com>"
+    }
+  }
+}
